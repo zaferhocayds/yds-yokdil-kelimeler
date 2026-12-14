@@ -1,0 +1,5622 @@
+[
+ {
+  "no": 1,
+  "kelime": "Abolish",
+  "turkce_anlami": "İptal Etmek, Kaldırmak, Yürürlükten Kaldırmak"
+ },
+ {
+  "no": 2,
+  "kelime": "Abolition",
+  "turkce_anlami": "Kaldırma, Yürürlükten Kaldırma"
+ },
+ {
+  "no": 3,
+  "kelime": "Absorb",
+  "turkce_anlami": "Emmek, Karşılamak, Dengelemek"
+ },
+ {
+  "no": 4,
+  "kelime": "Abuse",
+  "turkce_anlami": "Kötüye Kullanma, Suistimal Etme"
+ },
+ {
+  "no": 5,
+  "kelime": "Academic",
+  "turkce_anlami": "Akademik"
+ },
+ {
+  "no": 6,
+  "kelime": "Accelerator",
+  "turkce_anlami": "Gaz Pedalı"
+ },
+ {
+  "no": 7,
+  "kelime": "Accent",
+  "turkce_anlami": "Şive, Aksan"
+ },
+ {
+  "no": 8,
+  "kelime": "Access",
+  "turkce_anlami": "1) Erişim, Giriş 2) Yol"
+ },
+ {
+  "no": 9,
+  "kelime": "Accessible",
+  "turkce_anlami": "1) Erişilebilir 2) Kolay Bulunur"
+ },
+ {
+  "no": 10,
+  "kelime": "Accounting",
+  "turkce_anlami": "Muhasebe"
+ },
+ {
+  "no": 11,
+  "kelime": "Accumulate",
+  "turkce_anlami": "Toplamak, Biriktirmek"
+ },
+ {
+  "no": 12,
+  "kelime": "Accused",
+  "turkce_anlami": "1) Sanık 2) Suçlanan"
+ },
+ {
+  "no": 13,
+  "kelime": "Accustom",
+  "turkce_anlami": "Alıştırmak"
+ },
+ {
+  "no": 14,
+  "kelime": "Accustomed",
+  "turkce_anlami": "Alışık, Alışkın"
+ },
+ {
+  "no": 15,
+  "kelime": "Achieve",
+  "turkce_anlami": "Üstesinden Gelmek, Başarmak"
+ },
+ {
+  "no": 16,
+  "kelime": "Achievement",
+  "turkce_anlami": "Başarı"
+ },
+ {
+  "no": 17,
+  "kelime": "Acid",
+  "turkce_anlami": "Asit"
+ },
+ {
+  "no": 18,
+  "kelime": "Acknowledge",
+  "turkce_anlami": "Kabul Etmek, Onaylamak"
+ },
+ {
+  "no": 19,
+  "kelime": "Acquire",
+  "turkce_anlami": "Edinmek"
+ },
+ {
+  "no": 20,
+  "kelime": "Acquisition",
+  "turkce_anlami": "Edinme, Edinim, Satın Alma (Şirket)"
+ },
+ {
+  "no": 21,
+  "kelime": "Addict",
+  "turkce_anlami": "Bağımlı, Tiryaki, Müptela"
+ },
+ {
+  "no": 22,
+  "kelime": "Admiral",
+  "turkce_anlami": "Amiral"
+ },
+ {
+  "no": 23,
+  "kelime": "Admission",
+  "turkce_anlami": "1) Kabul, İtiraf 2) Giriş"
+ },
+ {
+  "no": 24,
+  "kelime": "Adopt",
+  "turkce_anlami": "1) Kabul Etmek 2) Evlat Edinmek"
+ },
+ {
+  "no": 25,
+  "kelime": "Adverse",
+  "turkce_anlami": "Olumsuz, Ters, Zararlı (Adverse Effects: Yan Etkiler); Zıt, Karşı"
+ },
+ {
+  "no": 26,
+  "kelime": "Airport",
+  "turkce_anlami": "Havaalanı"
+ },
+ {
+  "no": 27,
+  "kelime": "Album",
+  "turkce_anlami": "Albüm"
+ },
+ {
+  "no": 28,
+  "kelime": "Alcohol",
+  "turkce_anlami": "Alkol"
+ },
+ {
+  "no": 29,
+  "kelime": "Allocate",
+  "turkce_anlami": "Tahsis Etmek, Dağıtmak, Bölüştürmek"
+ },
+ {
+  "no": 30,
+  "kelime": "Allocations",
+  "turkce_anlami": "Tahsisat"
+ },
+ {
+  "no": 31,
+  "kelime": "Allowance",
+  "turkce_anlami": "Düzenli Sağlanan Para, Harçlık"
+ },
+ {
+  "no": 32,
+  "kelime": "Ally",
+  "turkce_anlami": "Müttefik; İttifak Kurmak"
+ },
+ {
+  "no": 33,
+  "kelime": "Alphabet",
+  "turkce_anlami": "Alfabe"
+ },
+ {
+  "no": 34,
+  "kelime": "Alter",
+  "turkce_anlami": "Değiştirmek"
+ },
+ {
+  "no": 35,
+  "kelime": "Alternative",
+  "turkce_anlami": "Alternatif, Seçenek"
+ },
+ {
+  "no": 36,
+  "kelime": "Amateur",
+  "turkce_anlami": "Amatör"
+ },
+ {
+  "no": 37,
+  "kelime": "Ambulance",
+  "turkce_anlami": "Ambulans"
+ },
+ {
+  "no": 38,
+  "kelime": "Amend",
+  "turkce_anlami": "Düzeltmek, Değiştirmek (Yasa Vb.)"
+ },
+ {
+  "no": 39,
+  "kelime": "Ample",
+  "turkce_anlami": "Geniş, Bol"
+ },
+ {
+  "no": 40,
+  "kelime": "Anchor",
+  "turkce_anlami": "1) Çapa 2) Demir Atmak (Gemi)"
+ },
+ {
+  "no": 41,
+  "kelime": "Angel",
+  "turkce_anlami": "Melek"
+ },
+ {
+  "no": 42,
+  "kelime": "Anger",
+  "turkce_anlami": "Öfke; Kızdırmak"
+ },
+ {
+  "no": 43,
+  "kelime": "Angle",
+  "turkce_anlami": "Açı, Köşe"
+ },
+ {
+  "no": 44,
+  "kelime": "Anticipate",
+  "turkce_anlami": "1) Öngörmek 2) Beklemek"
+ },
+ {
+  "no": 45,
+  "kelime": "Antique",
+  "turkce_anlami": "Antika"
+ },
+ {
+  "no": 46,
+  "kelime": "Anxiously",
+  "turkce_anlami": "Endişeyle, Merakla"
+ },
+ {
+  "no": 47,
+  "kelime": "Apartment",
+  "turkce_anlami": "Apartman Dairesi"
+ },
+ {
+  "no": 48,
+  "kelime": "Apparently",
+  "turkce_anlami": "Görünüşe Göre, Anlaşılan"
+ },
+ {
+  "no": 49,
+  "kelime": "Articles Of",
+  "turkce_anlami": "Ana Sözleşme"
+ },
+ {
+  "no": 50,
+  "kelime": "Aspect",
+  "turkce_anlami": "Görünüş, Görüş, Hâl, Çehre, Durum"
+ },
+ {
+  "no": 51,
+  "kelime": "Asset",
+  "turkce_anlami": "Varlık"
+ },
+ {
+  "no": 52,
+  "kelime": "Association",
+  "turkce_anlami": "Cemiyet, Birlik, İlişki, Çağrışım"
+ },
+ {
+  "no": 53,
+  "kelime": "Assurance",
+  "turkce_anlami": "Güvence, Teminat, Güven, Söz"
+ },
+ {
+  "no": 54,
+  "kelime": "Assure",
+  "turkce_anlami": "Temin Etmek, Söz Vermek, İkna Etmek"
+ },
+ {
+  "no": 55,
+  "kelime": "Assured",
+  "turkce_anlami": "1) Kesin, Garantili 2) Kendine Güvenen"
+ },
+ {
+  "no": 56,
+  "kelime": "Attachment",
+  "turkce_anlami": "1) İlave, Ek 2) Bağlılık"
+ },
+ {
+  "no": 57,
+  "kelime": "Attendant",
+  "turkce_anlami": "1) Hizmetçi, Hizmetkâr 2) Refakat Eden Kimse"
+ },
+ {
+  "no": 58,
+  "kelime": "Auction",
+  "turkce_anlami": "Müzayede, Mezat"
+ },
+ {
+  "no": 59,
+  "kelime": "Audience",
+  "turkce_anlami": "İzleyici (Tv, Tiyatro Vb.)"
+ },
+ {
+  "no": 60,
+  "kelime": "Augment",
+  "turkce_anlami": "İlave Etmek, Artırmak, Zam Yapmak"
+ },
+ {
+  "no": 61,
+  "kelime": "Augmentation",
+  "turkce_anlami": "Artış, Artırma, Ekleme"
+ },
+ {
+  "no": 62,
+  "kelime": "Author",
+  "turkce_anlami": "Yazar"
+ },
+ {
+  "no": 63,
+  "kelime": "Authority",
+  "turkce_anlami": "Otorite, Yetki; Yetkili Makam"
+ },
+ {
+  "no": 64,
+  "kelime": "Award",
+  "turkce_anlami": "Ödül, Mükâfat; Ödüllendirmek"
+ },
+ {
+  "no": 65,
+  "kelime": "Awkward",
+  "turkce_anlami": "1) Acemi, Sakar 2) Kullanılması, Anlaşılması Güç"
+ },
+ {
+  "no": 66,
+  "kelime": "Babysitter",
+  "turkce_anlami": "Çocuk Bakıcısı"
+ },
+ {
+  "no": 67,
+  "kelime": "Bachelor",
+  "turkce_anlami": "1) Bekâr 2) Üniversitenin İlk Derecesi"
+ },
+ {
+  "no": 68,
+  "kelime": "Backbone",
+  "turkce_anlami": "1) Omurga 2) Temel Taşı, En Önemli Bölüm"
+ },
+ {
+  "no": 69,
+  "kelime": "Bale",
+  "turkce_anlami": "Balya (Halı, Tütün Vs.)"
+ },
+ {
+  "no": 70,
+  "kelime": "Banal",
+  "turkce_anlami": "Banal, Adi"
+ },
+ {
+  "no": 71,
+  "kelime": "Bandage",
+  "turkce_anlami": "Bandaj, Yara Bandı"
+ },
+ {
+  "no": 72,
+  "kelime": "Baneful",
+  "turkce_anlami": "Zararlı, Kötü (A Baneful Influence=Kötü Etki)"
+ },
+ {
+  "no": 73,
+  "kelime": "Banish",
+  "turkce_anlami": "1) Sürgüne Göndermek 2) (Aklından) Atmak, Uzaklaştırmak"
+ },
+ {
+  "no": 74,
+  "kelime": "Barbarous",
+  "turkce_anlami": "Barbar, Vahşi"
+ },
+ {
+  "no": 75,
+  "kelime": "Barber",
+  "turkce_anlami": "Berber"
+ },
+ {
+  "no": 76,
+  "kelime": "Basin",
+  "turkce_anlami": "1) Leğen 2) Leğen Dolusu 3) Havza"
+ },
+ {
+  "no": 77,
+  "kelime": "Bastardize",
+  "turkce_anlami": "1) Değerini Düşürmek 2) Konunun Anlamını Değiştirmek"
+ },
+ {
+  "no": 78,
+  "kelime": "Battery",
+  "turkce_anlami": "Pil"
+ },
+ {
+  "no": 79,
+  "kelime": "Bawl",
+  "turkce_anlami": "Bağırmak Veya Ağlamak (Seslice)"
+ },
+ {
+  "no": 80,
+  "kelime": "Beforehand",
+  "turkce_anlami": "Önceden"
+ },
+ {
+  "no": 81,
+  "kelime": "Bias",
+  "turkce_anlami": "Önyargı, Eğilim"
+ },
+ {
+  "no": 82,
+  "kelime": "Birthday",
+  "turkce_anlami": "Doğum Günü"
+ },
+ {
+  "no": 83,
+  "kelime": "Bladder",
+  "turkce_anlami": "1) Mesane, Kese 2) İç Lastik"
+ },
+ {
+  "no": 84,
+  "kelime": "Blade",
+  "turkce_anlami": "Bıçak, Bıçak Ağzı, Jilet"
+ },
+ {
+  "no": 85,
+  "kelime": "Blister",
+  "turkce_anlami": "Kabarcık"
+ },
+ {
+  "no": 86,
+  "kelime": "Blockade",
+  "turkce_anlami": "Ablukaya Alma"
+ },
+ {
+  "no": 87,
+  "kelime": "Blouse",
+  "turkce_anlami": "Bluz"
+ },
+ {
+  "no": 88,
+  "kelime": "Bodyguard",
+  "turkce_anlami": "Koruma, Koruma Görevlisi"
+ },
+ {
+  "no": 89,
+  "kelime": "Boiler",
+  "turkce_anlami": "Kazan"
+ },
+ {
+  "no": 90,
+  "kelime": "Bolt",
+  "turkce_anlami": "1) Cıvata 2) Sürgü (Kapı) 3) Ani Kaçış (Korkuyla) 4) Yıldırım"
+ },
+ {
+  "no": 91,
+  "kelime": "Bonnet",
+  "turkce_anlami": "1) Çocuk Başlığı 2) Arabanın Kaputu"
+ },
+ {
+  "no": 92,
+  "kelime": "Bony",
+  "turkce_anlami": "Çok Zayıf"
+ },
+ {
+  "no": 93,
+  "kelime": "Booklet",
+  "turkce_anlami": "Kitapçık, Broşür"
+ },
+ {
+  "no": 94,
+  "kelime": "Boom",
+  "turkce_anlami": "1) Gürlemek, Gümbürdemek 2) Hızla Büyümek, Patlama (Ekonomik)"
+ },
+ {
+  "no": 95,
+  "kelime": "Boot",
+  "turkce_anlami": "1) Ayakkabı, Bot 2) Bagaj"
+ },
+ {
+  "no": 96,
+  "kelime": "Boring",
+  "turkce_anlami": "Sıkıcı (I’m Bored=Sıkıldım, I’m Boring=Sıkıcıyım)"
+ },
+ {
+  "no": 97,
+  "kelime": "Bother",
+  "turkce_anlami": "Can Sıkmak, Üzmek"
+ },
+ {
+  "no": 98,
+  "kelime": "Bounce",
+  "turkce_anlami": "1) Sekmek, Zıplamak 2) Zıplatmak (Top Vs.)"
+ },
+ {
+  "no": 99,
+  "kelime": "Bound",
+  "turkce_anlami": "1) Bağlı, Sınırlı 2) (Be Bound To) -Mek Zorunda, Kesin 3) Sıçramak"
+ },
+ {
+  "no": 100,
+  "kelime": "Boundary",
+  "turkce_anlami": "Sınır"
+ },
+ {
+  "no": 101,
+  "kelime": "Brake",
+  "turkce_anlami": "Frenlemek, Fren"
+ },
+ {
+  "no": 102,
+  "kelime": "Branch",
+  "turkce_anlami": "1) Dal 2) Şube, Kol"
+ },
+ {
+  "no": 103,
+  "kelime": "Brand",
+  "turkce_anlami": "1) Marka 2) Damga; Damgalamak"
+ },
+ {
+  "no": 104,
+  "kelime": "Brand-New",
+  "turkce_anlami": "Yepyeni, Hiç Kullanılmamış"
+ },
+ {
+  "no": 105,
+  "kelime": "Break Down",
+  "turkce_anlami": "1) Bozulmak, Çökmek; Çöküş 2) Ayrıştırmak, Sınıflandırmak, Döküm"
+ },
+ {
+  "no": 106,
+  "kelime": "Break-Out",
+  "turkce_anlami": "1) Aniden Başlama, Patlak Verme (Savaş) 2) Kaçma (Hapisten)"
+ },
+ {
+  "no": 107,
+  "kelime": "Breast",
+  "turkce_anlami": "Göğüs"
+ },
+ {
+  "no": 108,
+  "kelime": "Bribe",
+  "turkce_anlami": "Rüşvet; Rüşvet Vermek"
+ },
+ {
+  "no": 109,
+  "kelime": "Bride",
+  "turkce_anlami": "Gelin"
+ },
+ {
+  "no": 110,
+  "kelime": "Briefcase",
+  "turkce_anlami": "İş Çantası"
+ },
+ {
+  "no": 111,
+  "kelime": "Brilliant",
+  "turkce_anlami": "Parlak, Akıllı"
+ },
+ {
+  "no": 112,
+  "kelime": "Brochure",
+  "turkce_anlami": "Broşür"
+ },
+ {
+  "no": 113,
+  "kelime": "Broken",
+  "turkce_anlami": "Kırık"
+ },
+ {
+  "no": 114,
+  "kelime": "Broker",
+  "turkce_anlami": "Komisyoncu, Simsar"
+ },
+ {
+  "no": 115,
+  "kelime": "Brooch",
+  "turkce_anlami": "Broş, İğne"
+ },
+ {
+  "no": 116,
+  "kelime": "Brother-In-Law",
+  "turkce_anlami": "Kayınbirader, Enişte, Bacanak"
+ },
+ {
+  "no": 117,
+  "kelime": "Brow",
+  "turkce_anlami": "Kaş; Alın"
+ },
+ {
+  "no": 118,
+  "kelime": "Bucket",
+  "turkce_anlami": "Kova"
+ },
+ {
+  "no": 119,
+  "kelime": "Bull",
+  "turkce_anlami": "Boğa"
+ },
+ {
+  "no": 120,
+  "kelime": "Bullet",
+  "turkce_anlami": "Mermi"
+ },
+ {
+  "no": 121,
+  "kelime": "Bureau",
+  "turkce_anlami": "Büro"
+ },
+ {
+  "no": 122,
+  "kelime": "Bureaucracy",
+  "turkce_anlami": "Bürokrasi"
+ },
+ {
+  "no": 123,
+  "kelime": "By The Way",
+  "turkce_anlami": "Bu Arada, Aklıma Gelmişken"
+ },
+ {
+  "no": 124,
+  "kelime": "Cabbage",
+  "turkce_anlami": "Lahana"
+ },
+ {
+  "no": 125,
+  "kelime": "Cabin",
+  "turkce_anlami": "Kabin"
+ },
+ {
+  "no": 126,
+  "kelime": "Cabinet",
+  "turkce_anlami": "1) Dolap 2) Kabine (Bakanlar Kurulu)"
+ },
+ {
+  "no": 127,
+  "kelime": "Calf",
+  "turkce_anlami": "1) Fil Veya Balina Yavrusu, Buzağı 2) Baldır"
+ },
+ {
+  "no": 128,
+  "kelime": "Camel",
+  "turkce_anlami": "Deve"
+ },
+ {
+  "no": 129,
+  "kelime": "Canary",
+  "turkce_anlami": "1) Kanarya Kuşu 2) Kanarya Sarısı"
+ },
+ {
+  "no": 130,
+  "kelime": "Cancellation",
+  "turkce_anlami": "İptal"
+ },
+ {
+  "no": 131,
+  "kelime": "Cannon",
+  "turkce_anlami": "Top (Silah)"
+ },
+ {
+  "no": 132,
+  "kelime": "Capable",
+  "turkce_anlami": "Yetenekli, Muktedir, -Ebilen"
+ },
+ {
+  "no": 133,
+  "kelime": "Carbon-Paper",
+  "turkce_anlami": "Karbon Kâğıdı"
+ },
+ {
+  "no": 134,
+  "kelime": "Carefree",
+  "turkce_anlami": "Kaygısız, Tasasız"
+ },
+ {
+  "no": 135,
+  "kelime": "Careful",
+  "turkce_anlami": "Dikkatli"
+ },
+ {
+  "no": 136,
+  "kelime": "Careless",
+  "turkce_anlami": "Dikkatsiz"
+ },
+ {
+  "no": 137,
+  "kelime": "Cargo",
+  "turkce_anlami": "Kargo"
+ },
+ {
+  "no": 138,
+  "kelime": "Carrier",
+  "turkce_anlami": "Taşıyıcı"
+ },
+ {
+  "no": 139,
+  "kelime": "Carrot",
+  "turkce_anlami": "Havuç"
+ },
+ {
+  "no": 140,
+  "kelime": "Carryover",
+  "turkce_anlami": "Devir"
+ },
+ {
+  "no": 141,
+  "kelime": "Cartridge",
+  "turkce_anlami": "Kartuş, Şarjör"
+ },
+ {
+  "no": 142,
+  "kelime": "Cash Register",
+  "turkce_anlami": "Yazar Kasa"
+ },
+ {
+  "no": 143,
+  "kelime": "Casual",
+  "turkce_anlami": "1) Planlanmayan (Casual Meeting) 2) Günlük, Rahat, Sade"
+ },
+ {
+  "no": 144,
+  "kelime": "Caterpillar",
+  "turkce_anlami": "Tırtıl"
+ },
+ {
+  "no": 145,
+  "kelime": "Cauliflower",
+  "turkce_anlami": "Karnıbahar"
+ },
+ {
+  "no": 146,
+  "kelime": "Caution",
+  "turkce_anlami": "Uyarı; Dikkat, İhtiyat"
+ },
+ {
+  "no": 147,
+  "kelime": "Cave",
+  "turkce_anlami": "Mağara"
+ },
+ {
+  "no": 148,
+  "kelime": "Cease",
+  "turkce_anlami": "Durmak, Durdurmak, Sona Ermek"
+ },
+ {
+  "no": 149,
+  "kelime": "Cease-Fire",
+  "turkce_anlami": "Ateşkes"
+ },
+ {
+  "no": 150,
+  "kelime": "Celebration",
+  "turkce_anlami": "Kutlama"
+ },
+ {
+  "no": 151,
+  "kelime": "Cement",
+  "turkce_anlami": "Çimento"
+ },
+ {
+  "no": 152,
+  "kelime": "Central",
+  "turkce_anlami": "Merkezi"
+ },
+ {
+  "no": 153,
+  "kelime": "Centre",
+  "turkce_anlami": "Orta, Merkez"
+ },
+ {
+  "no": 154,
+  "kelime": "Cereal",
+  "turkce_anlami": "Tahıl, Tahıl Gevreği"
+ },
+ {
+  "no": 155,
+  "kelime": "Chamber",
+  "turkce_anlami": "Oda (Chamber Of Commerce = Ticaret Odası Vb.)"
+ },
+ {
+  "no": 156,
+  "kelime": "Champagne",
+  "turkce_anlami": "Şampanya"
+ },
+ {
+  "no": 157,
+  "kelime": "Channel",
+  "turkce_anlami": "Kanal (Tv, Radyo Gibi.)"
+ },
+ {
+  "no": 158,
+  "kelime": "Chapter",
+  "turkce_anlami": "Bölüm, Konu"
+ },
+ {
+  "no": 159,
+  "kelime": "Charity",
+  "turkce_anlami": "Hayır Kurumu; Hayırseverlik, Yardımseverlik"
+ },
+ {
+  "no": 160,
+  "kelime": "Charlatan",
+  "turkce_anlami": "Şarlatan"
+ },
+ {
+  "no": 161,
+  "kelime": "Chart",
+  "turkce_anlami": "Tablo, Çizelge"
+ },
+ {
+  "no": 162,
+  "kelime": "Charter",
+  "turkce_anlami": "1) Tüzük, Berat, İmtiyaz 2) Kiralık (Uçak, Gemi Vb.); Kiralamak"
+ },
+ {
+  "no": 163,
+  "kelime": "Chase",
+  "turkce_anlami": "Kovalamak"
+ },
+ {
+  "no": 164,
+  "kelime": "Chat",
+  "turkce_anlami": "Çene Çalmak, Sohbet"
+ },
+ {
+  "no": 165,
+  "kelime": "Cheek",
+  "turkce_anlami": "1) Yanak 2) Yüzsüzlük, Arsızlık"
+ },
+ {
+  "no": 166,
+  "kelime": "Cheeky",
+  "turkce_anlami": "Yüzsüz, Kaba, Kibar Olmayan"
+ },
+ {
+  "no": 167,
+  "kelime": "Cheerful",
+  "turkce_anlami": "Neşeli, Şen, Mutlu"
+ },
+ {
+  "no": 168,
+  "kelime": "Chef",
+  "turkce_anlami": "Aşçı, Şef (Yalnız Yiyecek Konusunda)"
+ },
+ {
+  "no": 169,
+  "kelime": "Cheque",
+  "turkce_anlami": "Çek"
+ },
+ {
+  "no": 170,
+  "kelime": "Chest",
+  "turkce_anlami": "1) Göğüs 2) Sandık"
+ },
+ {
+  "no": 171,
+  "kelime": "Chest Of Drawers",
+  "turkce_anlami": "Çekmeceli Dolap, Konsol"
+ },
+ {
+  "no": 172,
+  "kelime": "Chestnut",
+  "turkce_anlami": "Kestane"
+ },
+ {
+  "no": 173,
+  "kelime": "Chilli",
+  "turkce_anlami": "Acı Biber"
+ },
+ {
+  "no": 174,
+  "kelime": "Chilly",
+  "turkce_anlami": "Rahatsız Edici Soğuk"
+ },
+ {
+  "no": 175,
+  "kelime": "Chimney",
+  "turkce_anlami": "Baca"
+ },
+ {
+  "no": 176,
+  "kelime": "China",
+  "turkce_anlami": "1) Çin 2) Çini, Porselen Vb."
+ },
+ {
+  "no": 177,
+  "kelime": "Chip",
+  "turkce_anlami": "Ufak Parça, Yonga; Çip (Bilgisayar)"
+ },
+ {
+  "no": 178,
+  "kelime": "Chocolate",
+  "turkce_anlami": "Çikolata"
+ },
+ {
+  "no": 179,
+  "kelime": "Choice",
+  "turkce_anlami": "Seçim, İstek, Tercih"
+ },
+ {
+  "no": 180,
+  "kelime": "Choke",
+  "turkce_anlami": "1) Boğma, Tıkama (Boğarak Öldürmek) 2) Jikle"
+ },
+ {
+  "no": 181,
+  "kelime": "Chop",
+  "turkce_anlami": "1) Kesmek, Yarmak 2) Pirzola"
+ },
+ {
+  "no": 182,
+  "kelime": "Chuckle",
+  "turkce_anlami": "Kıkırdama"
+ },
+ {
+  "no": 183,
+  "kelime": "Cigar",
+  "turkce_anlami": "Puro"
+ },
+ {
+  "no": 184,
+  "kelime": "Circuit",
+  "turkce_anlami": "Devre (Closed-Circuit TV, Short Circuit=Kısa Devre Vb.)"
+ },
+ {
+  "no": 185,
+  "kelime": "Claimant",
+  "turkce_anlami": "Mahkemeden Hak Talep Eden, Davacı"
+ },
+ {
+  "no": 186,
+  "kelime": "Clap",
+  "turkce_anlami": "Alkışlamak"
+ },
+ {
+  "no": 187,
+  "kelime": "Clay",
+  "turkce_anlami": "Kil"
+ },
+ {
+  "no": 188,
+  "kelime": "Client",
+  "turkce_anlami": "Müşteri, Müvekkil"
+ },
+ {
+  "no": 189,
+  "kelime": "Climate",
+  "turkce_anlami": "İklim"
+ },
+ {
+  "no": 190,
+  "kelime": "Clinic",
+  "turkce_anlami": "Klinik"
+ },
+ {
+  "no": 191,
+  "kelime": "Clip",
+  "turkce_anlami": "Kırpmak, Kesmek, Klips (Kâğıt, Saç Vb.)"
+ },
+ {
+  "no": 192,
+  "kelime": "Cloth",
+  "turkce_anlami": "Kumaş, Bez (A Piece Of Cloth)"
+ },
+ {
+  "no": 193,
+  "kelime": "Clown",
+  "turkce_anlami": "Palyaço"
+ },
+ {
+  "no": 194,
+  "kelime": "Clue",
+  "turkce_anlami": "İpucu"
+ },
+ {
+  "no": 195,
+  "kelime": "Clutch",
+  "turkce_anlami": "1) Debrijaj 2) Kavrama"
+ },
+ {
+  "no": 196,
+  "kelime": "Co",
+  "turkce_anlami": "Beraber (Co-Operate, Co-Education)"
+ },
+ {
+  "no": 197,
+  "kelime": "Co-Operate",
+  "turkce_anlami": "Birlikte Çalışmak"
+ },
+ {
+  "no": 198,
+  "kelime": "Coast",
+  "turkce_anlami": "Kıyı, Sahil"
+ },
+ {
+  "no": 199,
+  "kelime": "Cock",
+  "turkce_anlami": "1) Horoz, Erkek Kuş 2) Musluk, Vana 3) (Silahın) Horozunu Kaldırmak"
+ },
+ {
+  "no": 200,
+  "kelime": "Cocoa",
+  "turkce_anlami": "Kakao"
+ },
+ {
+  "no": 201,
+  "kelime": "Code",
+  "turkce_anlami": "Kod"
+ },
+ {
+  "no": 202,
+  "kelime": "Collapse",
+  "turkce_anlami": "1) Çökmek 2) Katlamak"
+ },
+ {
+  "no": 203,
+  "kelime": "Colleague",
+  "turkce_anlami": "Meslektaş"
+ },
+ {
+  "no": 204,
+  "kelime": "Collective",
+  "turkce_anlami": "Toplu Sözleşme"
+ },
+ {
+  "no": 205,
+  "kelime": "Colonel",
+  "turkce_anlami": "Albay"
+ },
+ {
+  "no": 206,
+  "kelime": "Column",
+  "turkce_anlami": "Sütun"
+ },
+ {
+  "no": 207,
+  "kelime": "Coma",
+  "turkce_anlami": "Koma, Koma Hali"
+ },
+ {
+  "no": 208,
+  "kelime": "Come Across",
+  "turkce_anlami": "Tesadüfen Karşılaşmak Veya Bulmak"
+ },
+ {
+  "no": 209,
+  "kelime": "Comet",
+  "turkce_anlami": "Kuyruklu Yıldız"
+ },
+ {
+  "no": 210,
+  "kelime": "Commemorate",
+  "turkce_anlami": "Anmak (Bir Olayı Veya Kişiyi)"
+ },
+ {
+  "no": 211,
+  "kelime": "Commission",
+  "turkce_anlami": "1) Atamak, Görevlendirmek 2) Komisyon (Kurul, Ücret)"
+ },
+ {
+  "no": 212,
+  "kelime": "Commit",
+  "turkce_anlami": "1) (Suç) İşlemek (To Commit Murder) 2) Taahhüt Etmek, Kendini Adamak"
+ },
+ {
+  "no": 213,
+  "kelime": "Commitment",
+  "turkce_anlami": "1) Taahhüt 2) Sorumluluk"
+ },
+ {
+  "no": 214,
+  "kelime": "Communicate",
+  "turkce_anlami": "İletişim Kurmak"
+ },
+ {
+  "no": 215,
+  "kelime": "Commute",
+  "turkce_anlami": "Evden İşe Her Gün Uzun Yol Gidip Gelmek"
+ },
+ {
+  "no": 216,
+  "kelime": "Compensate",
+  "turkce_anlami": "Telafi Etmek, Karşılamak"
+ },
+ {
+  "no": 217,
+  "kelime": "Compensation",
+  "turkce_anlami": "Telafi, Tazminat"
+ },
+ {
+  "no": 218,
+  "kelime": "Complicated",
+  "turkce_anlami": "Karışık, Komplike"
+ },
+ {
+  "no": 219,
+  "kelime": "Components",
+  "turkce_anlami": "Bileşen, Parça, Unsur"
+ },
+ {
+  "no": 220,
+  "kelime": "Compose",
+  "turkce_anlami": "Bestelemek, Yazmak (Şiir, Şarkı, Sanat Eseri)"
+ },
+ {
+  "no": 221,
+  "kelime": "Composition",
+  "turkce_anlami": "Kompozisyon, Bileşim"
+ },
+ {
+  "no": 222,
+  "kelime": "Compromise",
+  "turkce_anlami": "1) Uzlaşma, Uzlaşmak 2) Tehlikeye Atmak, Zarar Vermek"
+ },
+ {
+  "no": 223,
+  "kelime": "Computer",
+  "turkce_anlami": "Bilgisayar"
+ },
+ {
+  "no": 224,
+  "kelime": "Concentrate",
+  "turkce_anlami": "Yoğunlaşmak, Konsantre Olmak"
+ },
+ {
+  "no": 225,
+  "kelime": "Concept",
+  "turkce_anlami": "Kavram, Genel Fikir, Düşünce, Anlayış The concept of freedom differs from culture to culture. (Özgürlük kavramı kültürden kültüre değişir.)"
+ },
+ {
+  "no": 226,
+  "kelime": "Concern",
+  "turkce_anlami": "1) Endişe, Kaygı, Üzüntü 2) İlgi; İlgilendirmek"
+ },
+ {
+  "no": 227,
+  "kelime": "Conclusion",
+  "turkce_anlami": "Karar, Sonuç"
+ },
+ {
+  "no": 228,
+  "kelime": "Condemn",
+  "turkce_anlami": "1) Kınamak 2) Mahkûm Etmek (Veya Zorunlu Kılmak)"
+ },
+ {
+  "no": 229,
+  "kelime": "Conduct",
+  "turkce_anlami": "1) Davranış, Tavır 2) Yürütmek, Yapmak (Araştırma Vb.), Yönetmek"
+ },
+ {
+  "no": 230,
+  "kelime": "Cone",
+  "turkce_anlami": "1) Koni 2) Külah (Dondurma)"
+ },
+ {
+  "no": 231,
+  "kelime": "Conference",
+  "turkce_anlami": "Konferans"
+ },
+ {
+  "no": 232,
+  "kelime": "Confine",
+  "turkce_anlami": "Sınırlamak, Kapatmak, Hapsetmek"
+ },
+ {
+  "no": 233,
+  "kelime": "Conflict",
+  "turkce_anlami": "Çatışma, Çelişki"
+ },
+ {
+  "no": 234,
+  "kelime": "Consent",
+  "turkce_anlami": "Kabul Etme, Onaylama"
+ },
+ {
+  "no": 235,
+  "kelime": "Consequently",
+  "turkce_anlami": "Bundan Dolayı, Sonuç Olarak, Sonunda"
+ },
+ {
+  "no": 236,
+  "kelime": "Consign",
+  "turkce_anlami": "1) Satış İçin Gönderme 2) Başkasına Devretme (Sorumluluk)"
+ },
+ {
+  "no": 237,
+  "kelime": "Consistent",
+  "turkce_anlami": "Tutarlı, Uyumlu (Kişi, Yazı Vb.)"
+ },
+ {
+  "no": 238,
+  "kelime": "Constitute",
+  "turkce_anlami": "Oluşturmak, Teşkil Etmek"
+ },
+ {
+  "no": 239,
+  "kelime": "Constitution",
+  "turkce_anlami": "1) Anayasa 2) Bünye, Yapı"
+ },
+ {
+  "no": 240,
+  "kelime": "Construct",
+  "turkce_anlami": "İnşa Etmek, Yapmak"
+ },
+ {
+  "no": 241,
+  "kelime": "Consume",
+  "turkce_anlami": "Tüketmek"
+ },
+ {
+  "no": 242,
+  "kelime": "Consumption",
+  "turkce_anlami": "Tüketim"
+ },
+ {
+  "no": 243,
+  "kelime": "Contact",
+  "turkce_anlami": "Temas, Dokunma; İletişim, İletişime Geçmek"
+ },
+ {
+  "no": 244,
+  "kelime": "Contest",
+  "turkce_anlami": "Yarışma"
+ },
+ {
+  "no": 245,
+  "kelime": "Continent",
+  "turkce_anlami": "Kıta"
+ },
+ {
+  "no": 246,
+  "kelime": "Contract",
+  "turkce_anlami": "1) Sözleşme, Kontrat, Anlaşma 2) Büzülmek, Daralmak 3) (Hastalık) Kapmak"
+ },
+ {
+  "no": 247,
+  "kelime": "Contribute",
+  "turkce_anlami": "Katkıda Bulunmak"
+ },
+ {
+  "no": 248,
+  "kelime": "Convict",
+  "turkce_anlami": "Mahkûm, Suçlu; Mahkûm Etmek"
+ },
+ {
+  "no": 249,
+  "kelime": "Convince",
+  "turkce_anlami": "İkna Etmek"
+ },
+ {
+  "no": 250,
+  "kelime": "Cope",
+  "turkce_anlami": "Başa Çıkmak, Ayak Uydurmak"
+ },
+ {
+  "no": 251,
+  "kelime": "Cordon",
+  "turkce_anlami": "Kordon (Polis, Asker)"
+ },
+ {
+  "no": 252,
+  "kelime": "Cork",
+  "turkce_anlami": "Mantar (Corkscrew: Tirbuşon, Mantar Açacağı)"
+ },
+ {
+  "no": 253,
+  "kelime": "Corpse",
+  "turkce_anlami": "Ceset"
+ },
+ {
+  "no": 254,
+  "kelime": "Correspondent",
+  "turkce_anlami": "1) Mektuplaşan, Mektuba Cevap Veren 2) Muhabir"
+ },
+ {
+  "no": 255,
+  "kelime": "Corridor",
+  "turkce_anlami": "Koridor"
+ },
+ {
+  "no": 256,
+  "kelime": "Corruption",
+  "turkce_anlami": "Rüşvetçilik, Yolsuzluk"
+ },
+ {
+  "no": 257,
+  "kelime": "Cosmetic",
+  "turkce_anlami": "Kozmetik"
+ },
+ {
+  "no": 258,
+  "kelime": "Costume",
+  "turkce_anlami": "Kostüm"
+ },
+ {
+  "no": 259,
+  "kelime": "Coupe",
+  "turkce_anlami": "Spor Araba"
+ },
+ {
+  "no": 260,
+  "kelime": "Coupon",
+  "turkce_anlami": "Kupon"
+ },
+ {
+  "no": 261,
+  "kelime": "Cracker",
+  "turkce_anlami": "Kraker"
+ },
+ {
+  "no": 262,
+  "kelime": "Cramp",
+  "turkce_anlami": "Kramp"
+ },
+ {
+  "no": 263,
+  "kelime": "Crane",
+  "turkce_anlami": "Vinç İle Kaldırmak, Vinç"
+ },
+ {
+  "no": 264,
+  "kelime": "Credit",
+  "turkce_anlami": "Kredi"
+ },
+ {
+  "no": 265,
+  "kelime": "Crisis",
+  "turkce_anlami": "Kriz"
+ },
+ {
+  "no": 266,
+  "kelime": "Crisp",
+  "turkce_anlami": "1) Cips, Kızarmış Kuru Patates 2) Gevrek, Taze 3) Canlı, Net"
+ },
+ {
+  "no": 267,
+  "kelime": "Criterion",
+  "turkce_anlami": "Ölçüt, Kriter (Çoğulu: Criteria)"
+ },
+ {
+  "no": 268,
+  "kelime": "Critical",
+  "turkce_anlami": "Kritik"
+ },
+ {
+  "no": 269,
+  "kelime": "Crocodile",
+  "turkce_anlami": "Timsah"
+ },
+ {
+  "no": 270,
+  "kelime": "Crossword",
+  "turkce_anlami": "Çapraz Bulmaca"
+ },
+ {
+  "no": 271,
+  "kelime": "Crow",
+  "turkce_anlami": "1) Karga 2) Horoz Ötüşü"
+ },
+ {
+  "no": 272,
+  "kelime": "Crucial",
+  "turkce_anlami": "Çok Önemli, Hayati, Kritik"
+ },
+ {
+  "no": 273,
+  "kelime": "Crude",
+  "turkce_anlami": "Ham, İşlenmemiş (Crude Oil=Ham Petrol)"
+ },
+ {
+  "no": 274,
+  "kelime": "Curry",
+  "turkce_anlami": "Köri (Baharat, Yemek)"
+ },
+ {
+  "no": 275,
+  "kelime": "Cushion",
+  "turkce_anlami": "Minder, Yastık"
+ },
+ {
+  "no": 276,
+  "kelime": "Cylinder",
+  "turkce_anlami": "Silindir"
+ },
+ {
+  "no": 277,
+  "kelime": "Daisy",
+  "turkce_anlami": "Papatya"
+ },
+ {
+  "no": 278,
+  "kelime": "Damage",
+  "turkce_anlami": "Zarar, Zarar Vermek"
+ },
+ {
+  "no": 279,
+  "kelime": "Darling",
+  "turkce_anlami": "Sevgili"
+ },
+ {
+  "no": 280,
+  "kelime": "Date",
+  "turkce_anlami": "1) Tarih 2) Randevu, Buluşma 3) Hurma"
+ },
+ {
+  "no": 281,
+  "kelime": "Deadline",
+  "turkce_anlami": "Mühlet, Son Teslim Tarihi"
+ },
+ {
+  "no": 282,
+  "kelime": "Deadlock",
+  "turkce_anlami": "1) Çıkmaz 2) Açmaz"
+ },
+ {
+  "no": 283,
+  "kelime": "Deaf",
+  "turkce_anlami": "Sağır"
+ },
+ {
+  "no": 284,
+  "kelime": "Debatable",
+  "turkce_anlami": "Tartışılabilir"
+ },
+ {
+  "no": 285,
+  "kelime": "Debate",
+  "turkce_anlami": "Tartışma"
+ },
+ {
+  "no": 286,
+  "kelime": "Debt",
+  "turkce_anlami": "Borç"
+ },
+ {
+  "no": 287,
+  "kelime": "Decay",
+  "turkce_anlami": "Çürümek, Bozulmak"
+ },
+ {
+  "no": 288,
+  "kelime": "Decent",
+  "turkce_anlami": "Düzgün, Terbiyeli, Makul"
+ },
+ {
+  "no": 289,
+  "kelime": "Decline",
+  "turkce_anlami": "Azalmak, Gerilemek, Düşmek"
+ },
+ {
+  "no": 290,
+  "kelime": "Decrease",
+  "turkce_anlami": "Azalmak"
+ },
+ {
+  "no": 291,
+  "kelime": "Default",
+  "turkce_anlami": "İfa Etmeme, Hazır Bulunmama (Default Payment=Ödememe)"
+ },
+ {
+  "no": 292,
+  "kelime": "Defer",
+  "turkce_anlami": "Ertelemek, Geciktirmek"
+ },
+ {
+  "no": 293,
+  "kelime": "Deficit",
+  "turkce_anlami": "Açık (Budget Deficit=Bütçe Açığı)"
+ },
+ {
+  "no": 294,
+  "kelime": "Definition",
+  "turkce_anlami": "Tanım, Tanımlama"
+ },
+ {
+  "no": 295,
+  "kelime": "Deliberately",
+  "turkce_anlami": "Kasten, Bilerek, Bile Bile"
+ },
+ {
+  "no": 296,
+  "kelime": "Demoralize",
+  "turkce_anlami": "Cesaretini Kırmak, Moral Bozmak"
+ },
+ {
+  "no": 297,
+  "kelime": "Dependent",
+  "turkce_anlami": "Bağımlı (Independent: Bağımsız)"
+ },
+ {
+  "no": 298,
+  "kelime": "Deputation",
+  "turkce_anlami": "Heyet, Delegasyon"
+ },
+ {
+  "no": 299,
+  "kelime": "Deputy",
+  "turkce_anlami": "Vekil"
+ },
+ {
+  "no": 300,
+  "kelime": "Desperate",
+  "turkce_anlami": "Umutsuz, Çok Ciddi"
+ },
+ {
+  "no": 301,
+  "kelime": "Despite",
+  "turkce_anlami": "Rağmen"
+ },
+ {
+  "no": 302,
+  "kelime": "Destination",
+  "turkce_anlami": "Varış Noktası"
+ },
+ {
+  "no": 303,
+  "kelime": "Detach",
+  "turkce_anlami": "Ayırmak"
+ },
+ {
+  "no": 304,
+  "kelime": "Detective",
+  "turkce_anlami": "Dedektif"
+ },
+ {
+  "no": 305,
+  "kelime": "Dew",
+  "turkce_anlami": "Çiy"
+ },
+ {
+  "no": 306,
+  "kelime": "Diagram",
+  "turkce_anlami": "Şema, Diyagram"
+ },
+ {
+  "no": 307,
+  "kelime": "Diameter",
+  "turkce_anlami": "Çap"
+ },
+ {
+  "no": 308,
+  "kelime": "Dice",
+  "turkce_anlami": "Zarlar (Tavla)"
+ },
+ {
+  "no": 309,
+  "kelime": "Diet",
+  "turkce_anlami": "Rejim, Diyet"
+ },
+ {
+  "no": 310,
+  "kelime": "Digest",
+  "turkce_anlami": "1) Hazmetmek 2) Olayı Kavramak 3) Özet, Derleme"
+ },
+ {
+  "no": 311,
+  "kelime": "Dim",
+  "turkce_anlami": "Kısık, Sönük"
+ },
+ {
+  "no": 312,
+  "kelime": "Dip",
+  "turkce_anlami": "Daldırmak"
+ },
+ {
+  "no": 313,
+  "kelime": "Directory",
+  "turkce_anlami": "Rehber (Telefon Vb.)"
+ },
+ {
+  "no": 314,
+  "kelime": "Disaster",
+  "turkce_anlami": "Felaket, Afet"
+ },
+ {
+  "no": 315,
+  "kelime": "Disclose",
+  "turkce_anlami": "Açığa, Meydana Çıkarmak, Bilinmesini Sağlamak"
+ },
+ {
+  "no": 316,
+  "kelime": "Disco",
+  "turkce_anlami": "Disko"
+ },
+ {
+  "no": 317,
+  "kelime": "Disgust",
+  "turkce_anlami": "Tiksinti"
+ },
+ {
+  "no": 318,
+  "kelime": "Dismay",
+  "turkce_anlami": "1) Dehşet, Korku 2) Hayal Kırıklığı, Üzüntü"
+ },
+ {
+  "no": 319,
+  "kelime": "Disparity",
+  "turkce_anlami": "Eşitsizlik, Uçurum, Fark"
+ },
+ {
+  "no": 320,
+  "kelime": "Dispatch",
+  "turkce_anlami": "Sevk Etmek, Yollamak"
+ },
+ {
+  "no": 321,
+  "kelime": "Displace",
+  "turkce_anlami": "Yerinden Çıkarmak (Kuvvet Etkisi İle)"
+ },
+ {
+  "no": 322,
+  "kelime": "Distinction",
+  "turkce_anlami": "Ayrım, Fark; Üstünlük"
+ },
+ {
+  "no": 323,
+  "kelime": "Dive",
+  "turkce_anlami": "Dalmak, Dalış"
+ },
+ {
+  "no": 324,
+  "kelime": "Diver",
+  "turkce_anlami": "Dalgıç"
+ },
+ {
+  "no": 325,
+  "kelime": "Divorce",
+  "turkce_anlami": "Boşanmak"
+ },
+ {
+  "no": 326,
+  "kelime": "Dominate",
+  "turkce_anlami": "Hâkim Olmak"
+ },
+ {
+  "no": 327,
+  "kelime": "Donate",
+  "turkce_anlami": "Bağış Yapmak"
+ },
+ {
+  "no": 328,
+  "kelime": "Donation",
+  "turkce_anlami": "Bağış"
+ },
+ {
+  "no": 329,
+  "kelime": "Donor",
+  "turkce_anlami": "Bağış Yapan, Bağışçı, İyiliksever (Organ, Okul Bağışı Vb.)"
+ },
+ {
+  "no": 330,
+  "kelime": "Doom",
+  "turkce_anlami": "Kötü Kader, Kör Talih"
+ },
+ {
+  "no": 331,
+  "kelime": "Doomsday",
+  "turkce_anlami": "Kıyamet Günü"
+ },
+ {
+  "no": 332,
+  "kelime": "Dose",
+  "turkce_anlami": "Bir Seferde Alınan İlaç Miktarı"
+ },
+ {
+  "no": 333,
+  "kelime": "Down Payment",
+  "turkce_anlami": "Peşinat, Ön Ödeme"
+ },
+ {
+  "no": 334,
+  "kelime": "Doze",
+  "turkce_anlami": "Uyuklamak, Hafif Uyku"
+ },
+ {
+  "no": 335,
+  "kelime": "Dozen",
+  "turkce_anlami": "Düzine"
+ },
+ {
+  "no": 336,
+  "kelime": "Draft",
+  "turkce_anlami": "1) Taslak, Müsvedde 2) Banka Çeki, Ödeme Emri"
+ },
+ {
+  "no": 337,
+  "kelime": "Drag",
+  "turkce_anlami": "Sürüklemek"
+ },
+ {
+  "no": 338,
+  "kelime": "Dragon",
+  "turkce_anlami": "Ejderha"
+ },
+ {
+  "no": 339,
+  "kelime": "Drain",
+  "turkce_anlami": "1) Lağım, Gider, Su Yolu 2) Boşaltmak, Akıtmak"
+ },
+ {
+  "no": 340,
+  "kelime": "Drama",
+  "turkce_anlami": "Dram"
+ },
+ {
+  "no": 341,
+  "kelime": "Draught",
+  "turkce_anlami": "Hava Akımı, Cereyan"
+ },
+ {
+  "no": 342,
+  "kelime": "Draughts",
+  "turkce_anlami": "Dama Oyunu"
+ },
+ {
+  "no": 343,
+  "kelime": "Drawer",
+  "turkce_anlami": "Çekmece, Göz"
+ },
+ {
+  "no": 344,
+  "kelime": "Drown",
+  "turkce_anlami": "Boğulmak"
+ },
+ {
+  "no": 345,
+  "kelime": "Drug",
+  "turkce_anlami": "İlaç, Uyuşturucu Madde"
+ },
+ {
+  "no": 346,
+  "kelime": "Drum",
+  "turkce_anlami": "1) Davul 2) Makara 3) Varil, Bidon"
+ },
+ {
+  "no": 347,
+  "kelime": "Duck",
+  "turkce_anlami": "1) Ördek 2) Başını Eğmek"
+ },
+ {
+  "no": 348,
+  "kelime": "Duckling",
+  "turkce_anlami": "Küçük Ördek"
+ },
+ {
+  "no": 349,
+  "kelime": "Duel",
+  "turkce_anlami": "Düello"
+ },
+ {
+  "no": 350,
+  "kelime": "Dustbin",
+  "turkce_anlami": "Çöp Tenekesi"
+ },
+ {
+  "no": 351,
+  "kelime": "Dye",
+  "turkce_anlami": "Boya, Boyamak (Saç, Kâğıt Vb.)"
+ },
+ {
+  "no": 352,
+  "kelime": "Dynamite",
+  "turkce_anlami": "Dinamit"
+ },
+ {
+  "no": 353,
+  "kelime": "Dynamo",
+  "turkce_anlami": "Dinamo"
+ },
+ {
+  "no": 354,
+  "kelime": "Dynasty",
+  "turkce_anlami": "Hanedanlık"
+ },
+ {
+  "no": 355,
+  "kelime": "Eagle",
+  "turkce_anlami": "Kartal"
+ },
+ {
+  "no": 356,
+  "kelime": "Earthquake",
+  "turkce_anlami": "Deprem"
+ },
+ {
+  "no": 357,
+  "kelime": "Eel",
+  "turkce_anlami": "Yılan Balığı"
+ },
+ {
+  "no": 358,
+  "kelime": "Elapse",
+  "turkce_anlami": "Zamanın Geçmesi (3 Days Have Elapsed)"
+ },
+ {
+  "no": 359,
+  "kelime": "Embark",
+  "turkce_anlami": "1) Gemiye Ya Da Uçağa Binmek 2) Bir Şey Yapmaya Başlamak (Embark On)"
+ },
+ {
+  "no": 360,
+  "kelime": "Embarrassment",
+  "turkce_anlami": "1) Sıkıntı 2) Utanç"
+ },
+ {
+  "no": 361,
+  "kelime": "Embrace",
+  "turkce_anlami": "1) Sarılmak, Kucaklamak 2) Benimsemek, Kabul Etmek"
+ },
+ {
+  "no": 362,
+  "kelime": "Emotion",
+  "turkce_anlami": "Duygu, His"
+ },
+ {
+  "no": 363,
+  "kelime": "Emphasis",
+  "turkce_anlami": "Vurgu, Önem Verme"
+ },
+ {
+  "no": 364,
+  "kelime": "Emphasize",
+  "turkce_anlami": "Vurgulamak, Üzerinde Durmak"
+ },
+ {
+  "no": 365,
+  "kelime": "Emphatic",
+  "turkce_anlami": "Vurgulu, Kesin, Mutlak (Emphatic Victory=Kesin Zafer)"
+ },
+ {
+  "no": 366,
+  "kelime": "Empire",
+  "turkce_anlami": "İmparatorluk"
+ },
+ {
+  "no": 367,
+  "kelime": "Enormous",
+  "turkce_anlami": "Kocaman, İri"
+ },
+ {
+  "no": 368,
+  "kelime": "Entitle",
+  "turkce_anlami": "Yetki Vermek, Hak Vermek"
+ },
+ {
+  "no": 369,
+  "kelime": "Epitaph",
+  "turkce_anlami": "Mezar Taşı Yazısı"
+ },
+ {
+  "no": 370,
+  "kelime": "Equalize",
+  "turkce_anlami": "Eşitlemek"
+ },
+ {
+  "no": 371,
+  "kelime": "Equip",
+  "turkce_anlami": "Donatmak"
+ },
+ {
+  "no": 372,
+  "kelime": "Equipment",
+  "turkce_anlami": "Donanım, Teçhizat, Ekipman"
+ },
+ {
+  "no": 373,
+  "kelime": "Escort",
+  "turkce_anlami": "Refakatçi, Koruma; Eşlik Etmek, Refakat Etmek"
+ },
+ {
+  "no": 374,
+  "kelime": "Estate",
+  "turkce_anlami": "1) Steyşın Araba 2) Mal, Mülk, Arsa"
+ },
+ {
+  "no": 375,
+  "kelime": "Evacuate",
+  "turkce_anlami": "1) Boşaltmak, Tahliye Etmek 2) Tehlikeden Uzaklaştırmak"
+ },
+ {
+  "no": 376,
+  "kelime": "Evidence",
+  "turkce_anlami": "Delil, Kanıt"
+ },
+ {
+  "no": 377,
+  "kelime": "Evolution",
+  "turkce_anlami": "Evrim"
+ },
+ {
+  "no": 378,
+  "kelime": "Ex",
+  "turkce_anlami": "Sabık, Eski (Ex-Wife, Ex-President, Ex-Girlfriend)"
+ },
+ {
+  "no": 379,
+  "kelime": "Exceed",
+  "turkce_anlami": "Aşmak, Geçmek"
+ },
+ {
+  "no": 380,
+  "kelime": "Exclaim",
+  "turkce_anlami": "Bağırmak"
+ },
+ {
+  "no": 381,
+  "kelime": "Exclusive",
+  "turkce_anlami": "Umuma Açık Olmayan, Başkalarıyla Paylaşılmayan"
+ },
+ {
+  "no": 382,
+  "kelime": "Execute",
+  "turkce_anlami": "Yapmak, Yerine Getirmek, İnfaz Etmek, İdam Etmek"
+ },
+ {
+  "no": 383,
+  "kelime": "Exhaust",
+  "turkce_anlami": "1) Tüketmek, Bitirmek; Çok Yormak 2) Egzoz"
+ },
+ {
+  "no": 384,
+  "kelime": "Exhibit",
+  "turkce_anlami": "Teşhir Etmek, Göstermek"
+ },
+ {
+  "no": 385,
+  "kelime": "Exhibition",
+  "turkce_anlami": "Sergi"
+ },
+ {
+  "no": 386,
+  "kelime": "Expand",
+  "turkce_anlami": "1) Büyümek, Genişlemek 2) Daha Samimi Ve Konuşkan Olmak"
+ },
+ {
+  "no": 387,
+  "kelime": "Expansion",
+  "turkce_anlami": "1) Genişleme, Büyüme 2) Genişleyen Kısım, Ek"
+ },
+ {
+  "no": 388,
+  "kelime": "Experiment",
+  "turkce_anlami": "Deney"
+ },
+ {
+  "no": 389,
+  "kelime": "Expire",
+  "turkce_anlami": "(Süresi) Dolmak, Sona Ermek"
+ },
+ {
+  "no": 390,
+  "kelime": "Explosive",
+  "turkce_anlami": "Patlayıcı Madde"
+ },
+ {
+  "no": 391,
+  "kelime": "Export",
+  "turkce_anlami": "İhraç Malı, İhracat"
+ },
+ {
+  "no": 392,
+  "kelime": "Extinguish",
+  "turkce_anlami": "Işığı Veya Ateşi Söndürmek"
+ },
+ {
+  "no": 393,
+  "kelime": "Extreme",
+  "turkce_anlami": "Son Derece, Aşırı"
+ },
+ {
+  "no": 394,
+  "kelime": "Eyebrow",
+  "turkce_anlami": "Kaş"
+ },
+ {
+  "no": 395,
+  "kelime": "Eyelash",
+  "turkce_anlami": "Kirpik"
+ },
+ {
+  "no": 396,
+  "kelime": "Eyelid",
+  "turkce_anlami": "Göz Kapağı"
+ },
+ {
+  "no": 397,
+  "kelime": "Fable",
+  "turkce_anlami": "Masal, Efsane"
+ },
+ {
+  "no": 398,
+  "kelime": "Fabulous",
+  "turkce_anlami": "Harika, İnanılmaz"
+ },
+ {
+  "no": 399,
+  "kelime": "Fact",
+  "turkce_anlami": "Gerçek"
+ },
+ {
+  "no": 400,
+  "kelime": "Fake",
+  "turkce_anlami": "Taklit, Sahte"
+ },
+ {
+  "no": 401,
+  "kelime": "Fame",
+  "turkce_anlami": "Şöhret, Ün"
+ },
+ {
+  "no": 402,
+  "kelime": "Fan",
+  "turkce_anlami": "1) Vantilatör, Yelpaze 2) Taraftar"
+ },
+ {
+  "no": 403,
+  "kelime": "Fancy",
+  "turkce_anlami": "1) Hayal Kurma 2) Hoş Zevkli 3) Fantezi"
+ },
+ {
+  "no": 404,
+  "kelime": "Feature",
+  "turkce_anlami": "Özellik"
+ },
+ {
+  "no": 405,
+  "kelime": "Fed Up",
+  "turkce_anlami": "Bıkmış, Bezmiş (I’m Fed Up: Bıktım)"
+ },
+ {
+  "no": 406,
+  "kelime": "Federal",
+  "turkce_anlami": "Federal, Federe, Grup İçinde Birleşmiş"
+ },
+ {
+  "no": 407,
+  "kelime": "Ferry",
+  "turkce_anlami": "Feribot, Araba Vapuru"
+ },
+ {
+  "no": 408,
+  "kelime": "Fertile",
+  "turkce_anlami": "1) Verimli, Bereketli 2) Üretken"
+ },
+ {
+  "no": 409,
+  "kelime": "Fertilize",
+  "turkce_anlami": "1) Gübrelemek 2) Döllemek (Bees Fertilize The Flowers)"
+ },
+ {
+  "no": 410,
+  "kelime": "Festival",
+  "turkce_anlami": "Festival"
+ },
+ {
+  "no": 411,
+  "kelime": "Fiance",
+  "turkce_anlami": "Nişanlı"
+ },
+ {
+  "no": 412,
+  "kelime": "Fiction",
+  "turkce_anlami": "Kurgu (Roman)"
+ },
+ {
+  "no": 413,
+  "kelime": "Fig",
+  "turkce_anlami": "1) İncir 2) Çok Önemsiz Konu"
+ },
+ {
+  "no": 414,
+  "kelime": "Fire-Brigade",
+  "turkce_anlami": "İtfaiye"
+ },
+ {
+  "no": 415,
+  "kelime": "Fiscal",
+  "turkce_anlami": "Mali (Devletin Para, Vergi, Borç İşleriyle İlgili) (Fiscal Year=Mali Yıl)"
+ },
+ {
+  "no": 416,
+  "kelime": "Fist",
+  "turkce_anlami": "Yumruk"
+ },
+ {
+  "no": 417,
+  "kelime": "Flea",
+  "turkce_anlami": "Pire"
+ },
+ {
+  "no": 418,
+  "kelime": "Flee",
+  "turkce_anlami": "Kaçmak"
+ },
+ {
+  "no": 419,
+  "kelime": "Fleet",
+  "turkce_anlami": "Filo (Gemi Vb.)"
+ },
+ {
+  "no": 420,
+  "kelime": "Flipper",
+  "turkce_anlami": "1) Yüzme Paleti 2) Yüzgeç"
+ },
+ {
+  "no": 421,
+  "kelime": "Florist",
+  "turkce_anlami": "Çiçekçi, Çiçek Yetiştiren Kimse"
+ },
+ {
+  "no": 422,
+  "kelime": "Fluent",
+  "turkce_anlami": "Akıcı"
+ },
+ {
+  "no": 423,
+  "kelime": "Foam",
+  "turkce_anlami": "Köpük"
+ },
+ {
+  "no": 424,
+  "kelime": "Foam Rubber",
+  "turkce_anlami": "Sünger"
+ },
+ {
+  "no": 425,
+  "kelime": "Folk",
+  "turkce_anlami": "Halk"
+ },
+ {
+  "no": 426,
+  "kelime": "Football",
+  "turkce_anlami": "Futbol"
+ },
+ {
+  "no": 427,
+  "kelime": "Footprint",
+  "turkce_anlami": "Ayak İzi"
+ },
+ {
+  "no": 428,
+  "kelime": "Foreman",
+  "turkce_anlami": "Ustabaşı, Formen"
+ },
+ {
+  "no": 429,
+  "kelime": "Forever",
+  "turkce_anlami": "Sonsuza Dek, Sonsuza Kadar"
+ },
+ {
+  "no": 430,
+  "kelime": "Forge",
+  "turkce_anlami": "1) Sahtesini Yapmak 2) Demir Metale Şekil Vermek"
+ },
+ {
+  "no": 431,
+  "kelime": "Forger",
+  "turkce_anlami": "Kalpazan, Sahtekâr, Taklitçi"
+ },
+ {
+  "no": 432,
+  "kelime": "Formal",
+  "turkce_anlami": "Resmi, Ciddi"
+ },
+ {
+  "no": 433,
+  "kelime": "Forthwith",
+  "turkce_anlami": "Derhal, Hemen"
+ },
+ {
+  "no": 434,
+  "kelime": "Foul",
+  "turkce_anlami": "Pis, Kirli"
+ },
+ {
+  "no": 435,
+  "kelime": "Found",
+  "turkce_anlami": "Kurmak, Tesis Etmek"
+ },
+ {
+  "no": 436,
+  "kelime": "Fragile",
+  "turkce_anlami": "Kolay Kırılabilir"
+ },
+ {
+  "no": 437,
+  "kelime": "Frank",
+  "turkce_anlami": "Açık Sözlü, Samimi"
+ },
+ {
+  "no": 438,
+  "kelime": "Freight",
+  "turkce_anlami": "Hamule, Navlun"
+ },
+ {
+  "no": 439,
+  "kelime": "Fridge",
+  "turkce_anlami": "Buzdolabı"
+ },
+ {
+  "no": 440,
+  "kelime": "Frontier",
+  "turkce_anlami": "Sınır"
+ },
+ {
+  "no": 441,
+  "kelime": "Fry",
+  "turkce_anlami": "Kızartmak"
+ },
+ {
+  "no": 442,
+  "kelime": "Full Stop",
+  "turkce_anlami": "Nokta"
+ },
+ {
+  "no": 443,
+  "kelime": "Fundamental",
+  "turkce_anlami": "Temel, Önemli, Çok Gerekli"
+ },
+ {
+  "no": 444,
+  "kelime": "Funeral",
+  "turkce_anlami": "Cenaze"
+ },
+ {
+  "no": 445,
+  "kelime": "Furthermore",
+  "turkce_anlami": "Bunun Yanında, Ayrıca, Üstelik (=Moreover)"
+ },
+ {
+  "no": 446,
+  "kelime": "Fuse",
+  "turkce_anlami": "Sigorta (Elektrik Vb.)"
+ },
+ {
+  "no": 447,
+  "kelime": "Fuss",
+  "turkce_anlami": "Telaş, Telaşlanmak"
+ },
+ {
+  "no": 448,
+  "kelime": "Gaol",
+  "turkce_anlami": "Hapishane"
+ },
+ {
+  "no": 449,
+  "kelime": "Gay",
+  "turkce_anlami": "1) Mutlu, Parlak, Çok Renkli 2) Eşcinsel"
+ },
+ {
+  "no": 450,
+  "kelime": "Gear",
+  "turkce_anlami": "Vites, Dişli; Donanım, Teçhizat"
+ },
+ {
+  "no": 451,
+  "kelime": "Germ",
+  "turkce_anlami": "Mikrop"
+ },
+ {
+  "no": 452,
+  "kelime": "Ghost",
+  "turkce_anlami": "Hayalet, Hortlak"
+ },
+ {
+  "no": 453,
+  "kelime": "Gigolo",
+  "turkce_anlami": "Jigolo"
+ },
+ {
+  "no": 454,
+  "kelime": "Ginger",
+  "turkce_anlami": "Zencefil, Kızıl (Saç Rengi)"
+ },
+ {
+  "no": 455,
+  "kelime": "Globe",
+  "turkce_anlami": "Küre, Dünya"
+ },
+ {
+  "no": 456,
+  "kelime": "Glue",
+  "turkce_anlami": "Yapıştırıcı"
+ },
+ {
+  "no": 457,
+  "kelime": "Goal",
+  "turkce_anlami": "Hedef, Gaye, Gol"
+ },
+ {
+  "no": 458,
+  "kelime": "Gossip",
+  "turkce_anlami": "Dedikodu Yapmak, Dedikodu"
+ },
+ {
+  "no": 459,
+  "kelime": "Grapefruit",
+  "turkce_anlami": "Greyfurt"
+ },
+ {
+  "no": 460,
+  "kelime": "Grateful",
+  "turkce_anlami": "Minnettar"
+ },
+ {
+  "no": 461,
+  "kelime": "Gravestone",
+  "turkce_anlami": "Mezar Taşı"
+ },
+ {
+  "no": 462,
+  "kelime": "Graveyard",
+  "turkce_anlami": "Mezarlık"
+ },
+ {
+  "no": 463,
+  "kelime": "Greengrocer",
+  "turkce_anlami": "Manav"
+ },
+ {
+  "no": 464,
+  "kelime": "Groom",
+  "turkce_anlami": "Damat"
+ },
+ {
+  "no": 465,
+  "kelime": "Grumble",
+  "turkce_anlami": "Sızlanmak, Yakınmak"
+ },
+ {
+  "no": 466,
+  "kelime": "Guarantee",
+  "turkce_anlami": "Garanti"
+ },
+ {
+  "no": 467,
+  "kelime": "Guided Missile",
+  "turkce_anlami": "Güdümlü Füze"
+ },
+ {
+  "no": 468,
+  "kelime": "Guitar",
+  "turkce_anlami": "Gitar"
+ },
+ {
+  "no": 469,
+  "kelime": "Gulf",
+  "turkce_anlami": "Körfez"
+ },
+ {
+  "no": 470,
+  "kelime": "Guy",
+  "turkce_anlami": "Adam"
+ },
+ {
+  "no": 471,
+  "kelime": "Habitat",
+  "turkce_anlami": "Doğal Yuva (Hayvan, Bitki Vb. Yaşadığı Yer)"
+ },
+ {
+  "no": 472,
+  "kelime": "Hairdresser",
+  "turkce_anlami": "Kuaför, Berber"
+ },
+ {
+  "no": 473,
+  "kelime": "Hairdryer",
+  "turkce_anlami": "Saç Kurutma Makinesi"
+ },
+ {
+  "no": 474,
+  "kelime": "Halt",
+  "turkce_anlami": "Durmak, Durdurmak"
+ },
+ {
+  "no": 475,
+  "kelime": "Ham",
+  "turkce_anlami": "Jambon (Domuz Butu)"
+ },
+ {
+  "no": 476,
+  "kelime": "Hand Grenade",
+  "turkce_anlami": "El Bombası"
+ },
+ {
+  "no": 477,
+  "kelime": "Handicap",
+  "turkce_anlami": "Engel, Dezavantaj; Sakatlık"
+ },
+ {
+  "no": 478,
+  "kelime": "Hang On",
+  "turkce_anlami": "1) Beklemek (Hang On!: Bekle!) 2) Sıkıca Tutunmak"
+ },
+ {
+  "no": 479,
+  "kelime": "Happen",
+  "turkce_anlami": "Olmak"
+ },
+ {
+  "no": 480,
+  "kelime": "Headquarters",
+  "turkce_anlami": "Merkez, Karargâh"
+ },
+ {
+  "no": 481,
+  "kelime": "Headline",
+  "turkce_anlami": "Başlık (Gazetede)"
+ },
+ {
+  "no": 482,
+  "kelime": "Headphone",
+  "turkce_anlami": "Kulaklık"
+ },
+ {
+  "no": 483,
+  "kelime": "Hectare",
+  "turkce_anlami": "Hektar"
+ },
+ {
+  "no": 484,
+  "kelime": "Heritage",
+  "turkce_anlami": "Miras"
+ },
+ {
+  "no": 485,
+  "kelime": "Hinge",
+  "turkce_anlami": "1) Menteşe 2) Dayanak Noktası, Destek, Esas"
+ },
+ {
+  "no": 486,
+  "kelime": "Hold On",
+  "turkce_anlami": "1) Beklemek (Hold On!: Bekle!) 2) Tutunmak, Dayanmak"
+ },
+ {
+  "no": 487,
+  "kelime": "Holy",
+  "turkce_anlami": "Kutsal"
+ },
+ {
+  "no": 488,
+  "kelime": "Hook",
+  "turkce_anlami": "Çengel, Kanca"
+ },
+ {
+  "no": 489,
+  "kelime": "Horizontal",
+  "turkce_anlami": "Yatay"
+ },
+ {
+  "no": 490,
+  "kelime": "Hose",
+  "turkce_anlami": "Hortum"
+ },
+ {
+  "no": 491,
+  "kelime": "Hubbub",
+  "turkce_anlami": "Gürültü"
+ },
+ {
+  "no": 492,
+  "kelime": "Hug",
+  "turkce_anlami": "Sarılmak, Kucaklamak"
+ },
+ {
+  "no": 493,
+  "kelime": "Huge",
+  "turkce_anlami": "Çok Büyük"
+ },
+ {
+  "no": 494,
+  "kelime": "Human",
+  "turkce_anlami": "İnsan, Beşeri"
+ },
+ {
+  "no": 495,
+  "kelime": "Hush",
+  "turkce_anlami": "Sakinlik, Sessizlik, Sus"
+ },
+ {
+  "no": 496,
+  "kelime": "Hut",
+  "turkce_anlami": "Kulübe, Baraka"
+ },
+ {
+  "no": 497,
+  "kelime": "Idiot",
+  "turkce_anlami": "Aptal"
+ },
+ {
+  "no": 498,
+  "kelime": "Ignition",
+  "turkce_anlami": "1) Tutuşma, Ateşleme, Ateş Alma 2) Ateşleme Tertibatı"
+ },
+ {
+  "no": 499,
+  "kelime": "Ignore",
+  "turkce_anlami": "Önemsememek"
+ },
+ {
+  "no": 500,
+  "kelime": "Illustrate",
+  "turkce_anlami": "Resimle Göstermek"
+ },
+ {
+  "no": 501,
+  "kelime": "Imagination",
+  "turkce_anlami": "Tasavvur, Hayal"
+ },
+ {
+  "no": 502,
+  "kelime": "Imagine",
+  "turkce_anlami": "Tasavvur Etmek, Hayal Etmek"
+ },
+ {
+  "no": 503,
+  "kelime": "Imitate",
+  "turkce_anlami": "Örnek Almak, Taklit Etmek"
+ },
+ {
+  "no": 504,
+  "kelime": "Imitation",
+  "turkce_anlami": "Taklit"
+ },
+ {
+  "no": 505,
+  "kelime": "Immoral",
+  "turkce_anlami": "Ahlaksız, Edepsiz"
+ },
+ {
+  "no": 506,
+  "kelime": "Impair",
+  "turkce_anlami": "Bozmak, Zayıflatmak, Zarar Vermek"
+ },
+ {
+  "no": 507,
+  "kelime": "Implement",
+  "turkce_anlami": "1) Yürürlüğe Koymak 2) Alet"
+ },
+ {
+  "no": 508,
+  "kelime": "Imply",
+  "turkce_anlami": "İma Etmek, Dolaylı Anlatmak"
+ },
+ {
+  "no": 509,
+  "kelime": "Impress",
+  "turkce_anlami": "Etkilemek"
+ },
+ {
+  "no": 510,
+  "kelime": "Impressive",
+  "turkce_anlami": "Etkileyici, Göz Alıcı"
+ },
+ {
+  "no": 511,
+  "kelime": "Incentive",
+  "turkce_anlami": "Teşvik"
+ },
+ {
+  "no": 512,
+  "kelime": "Incidentally",
+  "turkce_anlami": "Bu Arada, Aklıma Gelmişken (=By The Way); Tesadüfen"
+ },
+ {
+  "no": 513,
+  "kelime": "Indefinite",
+  "turkce_anlami": "Belirsiz"
+ },
+ {
+  "no": 514,
+  "kelime": "Indefinitely",
+  "turkce_anlami": "Süresiz Olarak, Belirsiz Bir Süre"
+ },
+ {
+  "no": 515,
+  "kelime": "Indemnify",
+  "turkce_anlami": "Tazminat Ödemek, Zararı Karşılamak, Güvence Vermek"
+ },
+ {
+  "no": 516,
+  "kelime": "Indemnity",
+  "turkce_anlami": "Tazminat"
+ },
+ {
+  "no": 517,
+  "kelime": "Index",
+  "turkce_anlami": "İndeks, Dizin"
+ },
+ {
+  "no": 518,
+  "kelime": "Individual",
+  "turkce_anlami": "Ayrı, Birey, Fert, Kimse"
+ },
+ {
+  "no": 519,
+  "kelime": "Endorse",
+  "turkce_anlami": "Onaylamak, Desteklemek; (Çeki) Cıro Etmek"
+ },
+ {
+  "no": 520,
+  "kelime": "Endorsement",
+  "turkce_anlami": "Tasdik, Onay, Cıro"
+ },
+ {
+  "no": 521,
+  "kelime": "Inevitable",
+  "turkce_anlami": "Kaçınılmaz, Mutlaka Olacak"
+ },
+ {
+  "no": 522,
+  "kelime": "Infinite",
+  "turkce_anlami": "Sonsuz"
+ },
+ {
+  "no": 523,
+  "kelime": "Inflammable",
+  "turkce_anlami": "Yanıcı, Kolay Tutuşur"
+ },
+ {
+  "no": 524,
+  "kelime": "Inflate",
+  "turkce_anlami": "Şişirmek"
+ },
+ {
+  "no": 525,
+  "kelime": "Inflation",
+  "turkce_anlami": "Enflasyon"
+ },
+ {
+  "no": 526,
+  "kelime": "Inflexible",
+  "turkce_anlami": "Eğilmesi Zor, Bükülmez, İnatçı"
+ },
+ {
+  "no": 527,
+  "kelime": "Initial",
+  "turkce_anlami": "İlk Harf, Birinci, Baştaki, Paraf"
+ },
+ {
+  "no": 528,
+  "kelime": "Initiative",
+  "turkce_anlami": "Girişim, İlk Adım, İnisiyatif (Take The Initiative: İnisiyatif Almak)"
+ },
+ {
+  "no": 529,
+  "kelime": "Inject",
+  "turkce_anlami": "Enjekte Etmek, İğne Yapmak"
+ },
+ {
+  "no": 530,
+  "kelime": "Innocent",
+  "turkce_anlami": "Suçsuz, Masum"
+ },
+ {
+  "no": 531,
+  "kelime": "Insecure",
+  "turkce_anlami": "Güvensiz, Kendine Güvenmeyen; Emniyetsiz"
+ },
+ {
+  "no": 532,
+  "kelime": "Insolvent",
+  "turkce_anlami": "Müflis"
+ },
+ {
+  "no": 533,
+  "kelime": "Inspire",
+  "turkce_anlami": "İlham Vermek, Esinlemek, Teşvik Etmek"
+ },
+ {
+  "no": 534,
+  "kelime": "Instant",
+  "turkce_anlami": "Ani, Anlık, Hazır (Instant Coffee: Hazır Kahve)"
+ },
+ {
+  "no": 535,
+  "kelime": "Insulate",
+  "turkce_anlami": "İzole Etmek"
+ },
+ {
+  "no": 536,
+  "kelime": "Insult",
+  "turkce_anlami": "Hakaret Etmek, Onur Kırmak; Hakaret"
+ },
+ {
+  "no": 537,
+  "kelime": "Intangible",
+  "turkce_anlami": "Soyut, Maddi Olmayan, Manevi (Intangible Asset=Maddi Olmayan Varlık)"
+ },
+ {
+  "no": 538,
+  "kelime": "Intense",
+  "turkce_anlami": "Yoğun, Şiddetli"
+ },
+ {
+  "no": 539,
+  "kelime": "Intensive",
+  "turkce_anlami": "Yoğun (Labour-Intensive: Emek Yoğun)"
+ },
+ {
+  "no": 540,
+  "kelime": "Interfere",
+  "turkce_anlami": "1) Karışmak, Müdahale Etmek 2) Parazit Yapmak (Tv, Radyo)"
+ },
+ {
+  "no": 541,
+  "kelime": "Intestines",
+  "turkce_anlami": "Bağırsaklar"
+ },
+ {
+  "no": 542,
+  "kelime": "Invade",
+  "turkce_anlami": "İstila Etmek"
+ },
+ {
+  "no": 543,
+  "kelime": "Invoice",
+  "turkce_anlami": "Fatura"
+ },
+ {
+  "no": 544,
+  "kelime": "Involve",
+  "turkce_anlami": "İçermek, Gerektirmek, Dahil Etmek, Karıştırmak"
+ },
+ {
+  "no": 545,
+  "kelime": "Ironically",
+  "turkce_anlami": "İşin Garibi, Ne Gariptir Ki, İronik Biçimde (İnadına Tatilde Yağmur Yağdı.)"
+ },
+ {
+  "no": 546,
+  "kelime": "Irritate",
+  "turkce_anlami": "Kızdırmak, Sinirlendirmek, Tahriş Etmek (Deri Vb.)"
+ },
+ {
+  "no": 547,
+  "kelime": "Itch",
+  "turkce_anlami": "Kaşınmak, Kaşıntı"
+ },
+ {
+  "no": 548,
+  "kelime": "Item",
+  "turkce_anlami": "Madde, Parça, Öğe"
+ },
+ {
+  "no": 549,
+  "kelime": "Jack",
+  "turkce_anlami": "1) Kriko 2) Vale (Oyun Kâğıdında) 3) (Jack Up) Krikoyla Kaldırmak; (Fiyatı) Artırmak"
+ },
+ {
+  "no": 550,
+  "kelime": "Jackal",
+  "turkce_anlami": "Çakal"
+ },
+ {
+  "no": 551,
+  "kelime": "Jacket",
+  "turkce_anlami": "Ceket"
+ },
+ {
+  "no": 552,
+  "kelime": "Jaguar",
+  "turkce_anlami": "Jaguar"
+ },
+ {
+  "no": 553,
+  "kelime": "Jar",
+  "turkce_anlami": "Kavanoz"
+ },
+ {
+  "no": 554,
+  "kelime": "Jeans",
+  "turkce_anlami": "Jin, Kot Pantolon (Pamuklu)"
+ },
+ {
+  "no": 555,
+  "kelime": "Jelly",
+  "turkce_anlami": "Jöle"
+ },
+ {
+  "no": 556,
+  "kelime": "Jellyfish",
+  "turkce_anlami": "Denizanası, Medüz"
+ },
+ {
+  "no": 557,
+  "kelime": "Jockey",
+  "turkce_anlami": "Jokey"
+ },
+ {
+  "no": 558,
+  "kelime": "Jubilee",
+  "turkce_anlami": "Jübile"
+ },
+ {
+  "no": 559,
+  "kelime": "Keen",
+  "turkce_anlami": "1) İstekli, Hevesli 2) Keskin (Keen On: -E Meraklı, - Den Hoşlanmak)"
+ },
+ {
+  "no": 560,
+  "kelime": "Ketchup",
+  "turkce_anlami": "Ketçap"
+ },
+ {
+  "no": 561,
+  "kelime": "Kidnap",
+  "turkce_anlami": "Zorla Kaçırmak (İnsan, Hayvan Vb.)"
+ },
+ {
+  "no": 562,
+  "kelime": "Kidney",
+  "turkce_anlami": "Böbrek"
+ },
+ {
+  "no": 563,
+  "kelime": "Kin",
+  "turkce_anlami": "Aile, Akraba"
+ },
+ {
+  "no": 564,
+  "kelime": "Knight",
+  "turkce_anlami": "Silahşör, Şövalye, Satrançta At"
+ },
+ {
+  "no": 565,
+  "kelime": "Knob",
+  "turkce_anlami": "Tokmak, Tutacak"
+ },
+ {
+  "no": 566,
+  "kelime": "Label",
+  "turkce_anlami": "Etiket"
+ },
+ {
+  "no": 567,
+  "kelime": "Laboratory",
+  "turkce_anlami": "Laboratuvar"
+ },
+ {
+  "no": 568,
+  "kelime": "Ladle",
+  "turkce_anlami": "Kepçe (Yemek)"
+ },
+ {
+  "no": 569,
+  "kelime": "Lamppost",
+  "turkce_anlami": "Sokak Lambası"
+ },
+ {
+  "no": 570,
+  "kelime": "Lampshade",
+  "turkce_anlami": "Abajur"
+ },
+ {
+  "no": 571,
+  "kelime": "Lane",
+  "turkce_anlami": "Dar Yol, Şerit (Oto Yolda Vb.)"
+ },
+ {
+  "no": 572,
+  "kelime": "Lash",
+  "turkce_anlami": "Kamçı, Bir Şeyi Ani Ve Hızlı Sallamak"
+ },
+ {
+  "no": 573,
+  "kelime": "Launch",
+  "turkce_anlami": "Bir Şeye Başlamak, Roket Fırlatmak"
+ },
+ {
+  "no": 574,
+  "kelime": "Laundry-Basket",
+  "turkce_anlami": "Çamaşır Sepeti"
+ },
+ {
+  "no": 575,
+  "kelime": "League",
+  "turkce_anlami": "Birlik, Lig"
+ },
+ {
+  "no": 576,
+  "kelime": "Leak",
+  "turkce_anlami": "Sızıntı, Sızmak"
+ },
+ {
+  "no": 577,
+  "kelime": "Lease",
+  "turkce_anlami": "Belirli Bir Zaman İçin Kiralama"
+ },
+ {
+  "no": 578,
+  "kelime": "Lecture",
+  "turkce_anlami": "Ders, Konferans Vermek"
+ },
+ {
+  "no": 579,
+  "kelime": "Length",
+  "turkce_anlami": "Uzunluk"
+ },
+ {
+  "no": 580,
+  "kelime": "Lettuce",
+  "turkce_anlami": "Marul, Kıvırcık"
+ },
+ {
+  "no": 581,
+  "kelime": "Lever",
+  "turkce_anlami": "Kaldıraç, Manivela"
+ },
+ {
+  "no": 582,
+  "kelime": "Liar",
+  "turkce_anlami": "Yalancı"
+ },
+ {
+  "no": 583,
+  "kelime": "Lick",
+  "turkce_anlami": "Yalamak"
+ },
+ {
+  "no": 584,
+  "kelime": "Lid",
+  "turkce_anlami": "Kapak"
+ },
+ {
+  "no": 585,
+  "kelime": "Lighter",
+  "turkce_anlami": "Çakmak"
+ },
+ {
+  "no": 586,
+  "kelime": "Limit",
+  "turkce_anlami": "Had, Sınır, Limit"
+ },
+ {
+  "no": 587,
+  "kelime": "Liquidate",
+  "turkce_anlami": "Tasfiye Etmek, Öldürmek, Kurtulmak, Başından Atmak"
+ },
+ {
+  "no": 588,
+  "kelime": "Literature",
+  "turkce_anlami": "Edebiyat"
+ },
+ {
+  "no": 589,
+  "kelime": "Litter",
+  "turkce_anlami": "Çöp, Dağınıklık"
+ },
+ {
+  "no": 590,
+  "kelime": "Liver",
+  "turkce_anlami": "Karaciğer"
+ },
+ {
+  "no": 591,
+  "kelime": "Loaf",
+  "turkce_anlami": "Bütün Ekmek, Vakti Boşa Geçirmek"
+ },
+ {
+  "no": 592,
+  "kelime": "Loan",
+  "turkce_anlami": "Ödünç Vermek, Borç Vermek, Borç"
+ },
+ {
+  "no": 593,
+  "kelime": "Lobster",
+  "turkce_anlami": "İstakoz"
+ },
+ {
+  "no": 594,
+  "kelime": "Locate",
+  "turkce_anlami": "Yerini Bulmak, Yerleştirmek"
+ },
+ {
+  "no": 595,
+  "kelime": "Lonely",
+  "turkce_anlami": "Yalnız, Kimsesiz"
+ },
+ {
+  "no": 596,
+  "kelime": "Lorry",
+  "turkce_anlami": "Kamyon"
+ },
+ {
+  "no": 597,
+  "kelime": "Loyal",
+  "turkce_anlami": "Sadık"
+ },
+ {
+  "no": 598,
+  "kelime": "Loyalty",
+  "turkce_anlami": "Sadakat, Bağlılık"
+ },
+ {
+  "no": 599,
+  "kelime": "Magazine",
+  "turkce_anlami": "1) Dergi, Magazin 2) Silah Deposu 3) Şarjör (Silahın)"
+ },
+ {
+  "no": 600,
+  "kelime": "Magnet",
+  "turkce_anlami": "Mıknatıs"
+ },
+ {
+  "no": 601,
+  "kelime": "Magnificent",
+  "turkce_anlami": "Muhteşem, Görkemli"
+ },
+ {
+  "no": 602,
+  "kelime": "Magnifying-Glass",
+  "turkce_anlami": "Büyüteç"
+ },
+ {
+  "no": 603,
+  "kelime": "Maid",
+  "turkce_anlami": "Kadın Hizmetçi"
+ },
+ {
+  "no": 604,
+  "kelime": "Maintain",
+  "turkce_anlami": "1) Sürdürmek, Devam Ettirmek 2) Bakımını Yapmak, Korumak 3) İddia Etmek, Savunmak"
+ },
+ {
+  "no": 605,
+  "kelime": "Major",
+  "turkce_anlami": "1) Büyük, Önemli 2) Binbaşı (Orduda)"
+ },
+ {
+  "no": 606,
+  "kelime": "Majority",
+  "turkce_anlami": "Çoğunluk"
+ },
+ {
+  "no": 607,
+  "kelime": "Maniac",
+  "turkce_anlami": "Manyak"
+ },
+ {
+  "no": 608,
+  "kelime": "Manual",
+  "turkce_anlami": "El İle Yapılan, Elle Çalışan; Kullanım Kılavuzu"
+ },
+ {
+  "no": 609,
+  "kelime": "Manufacture",
+  "turkce_anlami": "Üretmek (Fab. Vb)"
+ },
+ {
+  "no": 610,
+  "kelime": "Margin",
+  "turkce_anlami": "Marj, Kenar Boşluğu, Pay"
+ },
+ {
+  "no": 611,
+  "kelime": "Marmalade",
+  "turkce_anlami": "Marmelat"
+ },
+ {
+  "no": 612,
+  "kelime": "Massacre",
+  "turkce_anlami": "Katliam, Katliam Yapmak"
+ },
+ {
+  "no": 613,
+  "kelime": "Massive",
+  "turkce_anlami": "Çok Büyük Ve Ağır"
+ },
+ {
+  "no": 614,
+  "kelime": "Mat",
+  "turkce_anlami": "Hasır, Paspas"
+ },
+ {
+  "no": 615,
+  "kelime": "Mate",
+  "turkce_anlami": "Arkadaş"
+ },
+ {
+  "no": 616,
+  "kelime": "Mathematics",
+  "turkce_anlami": "Matematik"
+ },
+ {
+  "no": 617,
+  "kelime": "Mattress",
+  "turkce_anlami": "Şilte, Yatak"
+ },
+ {
+  "no": 618,
+  "kelime": "Mature",
+  "turkce_anlami": "1) Olgun, Ergin (Hayvan, Meyve, İnsan) 2) Vadesi Gelen (Ödeme)"
+ },
+ {
+  "no": 619,
+  "kelime": "Maturity",
+  "turkce_anlami": "Olgunluk Zamanı, Vade Zamanı"
+ },
+ {
+  "no": 620,
+  "kelime": "Maximum",
+  "turkce_anlami": "Maksimum, Azami"
+ },
+ {
+  "no": 621,
+  "kelime": "Meadow",
+  "turkce_anlami": "Çayır, Mera"
+ },
+ {
+  "no": 622,
+  "kelime": "Mechanic",
+  "turkce_anlami": "1) Tamirci, Makine Ustası 2) El Sanatlarına Ait 3) Mekanik"
+ },
+ {
+  "no": 623,
+  "kelime": "Medical",
+  "turkce_anlami": "Tıbbi"
+ },
+ {
+  "no": 624,
+  "kelime": "Merely",
+  "turkce_anlami": "Sadece, Ancak"
+ },
+ {
+  "no": 625,
+  "kelime": "Merge",
+  "turkce_anlami": "Birleşmek, Birleştirmek, Konsolidasyon (Şirket, Devlet)"
+ },
+ {
+  "no": 626,
+  "kelime": "Merit",
+  "turkce_anlami": "Hak Etmek, Değmek; Değer, Liyakat"
+ },
+ {
+  "no": 627,
+  "kelime": "Might",
+  "turkce_anlami": "1) Kuvvet, Kudret 2) Belki (Might Be:Az İhtimalli.)"
+ },
+ {
+  "no": 628,
+  "kelime": "Mike",
+  "turkce_anlami": "Mikrofon"
+ },
+ {
+  "no": 629,
+  "kelime": "Mild",
+  "turkce_anlami": "1) Hafif 2) Yumuşak 3) Ilık"
+ },
+ {
+  "no": 630,
+  "kelime": "Millet",
+  "turkce_anlami": "Darı"
+ },
+ {
+  "no": 631,
+  "kelime": "Millionaire",
+  "turkce_anlami": "Milyoner"
+ },
+ {
+  "no": 632,
+  "kelime": "Mince",
+  "turkce_anlami": "Kıyma (Et Vb.), Kıymak"
+ },
+ {
+  "no": 633,
+  "kelime": "Miracle",
+  "turkce_anlami": "Mucize"
+ },
+ {
+  "no": 634,
+  "kelime": "Miser",
+  "turkce_anlami": "Hasis, Cimri"
+ },
+ {
+  "no": 635,
+  "kelime": "Miserable",
+  "turkce_anlami": "Sefil, Perişan, Çok Mutsuz"
+ },
+ {
+  "no": 636,
+  "kelime": "Misery",
+  "turkce_anlami": "Sefalet"
+ },
+ {
+  "no": 637,
+  "kelime": "Mislay",
+  "turkce_anlami": "Nereye Koyduğunu Unutmak"
+ },
+ {
+  "no": 638,
+  "kelime": "Mobile",
+  "turkce_anlami": "Oynak, Hareketli, Seyyar"
+ },
+ {
+  "no": 639,
+  "kelime": "Moisture",
+  "turkce_anlami": "Nem"
+ },
+ {
+  "no": 640,
+  "kelime": "Mole",
+  "turkce_anlami": "1) Köstebek 2) Vücuttaki Ben"
+ },
+ {
+  "no": 641,
+  "kelime": "Monument",
+  "turkce_anlami": "Anıt, Abide"
+ },
+ {
+  "no": 642,
+  "kelime": "Mood",
+  "turkce_anlami": "Mizaç, Ruh Hali"
+ },
+ {
+  "no": 643,
+  "kelime": "Moral",
+  "turkce_anlami": "Ahlaki; Kıssadan Hisse"
+ },
+ {
+  "no": 644,
+  "kelime": "Morale",
+  "turkce_anlami": "Moral"
+ },
+ {
+  "no": 645,
+  "kelime": "Mortgage",
+  "turkce_anlami": "İpotek"
+ },
+ {
+  "no": 646,
+  "kelime": "Mosquito",
+  "turkce_anlami": "Sivrisinek"
+ },
+ {
+  "no": 647,
+  "kelime": "Moss",
+  "turkce_anlami": "Yosun (Nemli Yerlerde Oluşan)"
+ },
+ {
+  "no": 648,
+  "kelime": "Motion",
+  "turkce_anlami": "Hareket, Önerge"
+ },
+ {
+  "no": 649,
+  "kelime": "Motive",
+  "turkce_anlami": "1) Neden, Sebep 2) Güdü"
+ },
+ {
+  "no": 650,
+  "kelime": "Mud-Guard",
+  "turkce_anlami": "Çamurluk"
+ },
+ {
+  "no": 651,
+  "kelime": "Multiply",
+  "turkce_anlami": "Çarpmak, Çoğalmak"
+ },
+ {
+  "no": 652,
+  "kelime": "Murmur",
+  "turkce_anlami": "Mırıldanmak, Uğultu"
+ },
+ {
+  "no": 653,
+  "kelime": "Muscle",
+  "turkce_anlami": "Pazu, Kas"
+ },
+ {
+  "no": 654,
+  "kelime": "Museum",
+  "turkce_anlami": "Müze"
+ },
+ {
+  "no": 655,
+  "kelime": "Mushroom",
+  "turkce_anlami": "Mantar"
+ },
+ {
+  "no": 656,
+  "kelime": "Muslim",
+  "turkce_anlami": "Müslüman"
+ },
+ {
+  "no": 657,
+  "kelime": "Mustard",
+  "turkce_anlami": "Hardal"
+ },
+ {
+  "no": 658,
+  "kelime": "Mute",
+  "turkce_anlami": "1) Sessiz 2) Dilsiz"
+ },
+ {
+  "no": 659,
+  "kelime": "Mutter",
+  "turkce_anlami": "Mırıldanmak, Kısık Sesle Söylenmek"
+ },
+ {
+  "no": 660,
+  "kelime": "Mutual",
+  "turkce_anlami": "Karşılıklı, Müşterek, İki Taraflı (Mutual Friend = Ortak Arkadaş)"
+ },
+ {
+  "no": 661,
+  "kelime": "Napkin",
+  "turkce_anlami": "Peçete"
+ },
+ {
+  "no": 662,
+  "kelime": "Narrate",
+  "turkce_anlami": "Anlatmak, Söylemek"
+ },
+ {
+  "no": 663,
+  "kelime": "Nasty",
+  "turkce_anlami": "Pis, Kötü Kokulu, Hoş Olmayan"
+ },
+ {
+  "no": 664,
+  "kelime": "Naughty",
+  "turkce_anlami": "Yaramaz (Naughty Child = Yaramaz Çocuk)"
+ },
+ {
+  "no": 665,
+  "kelime": "Needless",
+  "turkce_anlami": "Lüzumsuz"
+ },
+ {
+  "no": 666,
+  "kelime": "Negotiate",
+  "turkce_anlami": "Görüşmek, Müzakere Etmek"
+ },
+ {
+  "no": 667,
+  "kelime": "Network",
+  "turkce_anlami": "Ağ, Şebeke"
+ },
+ {
+  "no": 668,
+  "kelime": "Nickname",
+  "turkce_anlami": "Takılmış Ad, Lakap"
+ },
+ {
+  "no": 669,
+  "kelime": "Nightmare",
+  "turkce_anlami": "Kabus"
+ },
+ {
+  "no": 670,
+  "kelime": "Nominate",
+  "turkce_anlami": "1) Aday Göstermek (Başkan Vb.) 2) Atamak, Görevlendirmek"
+ },
+ {
+  "no": 671,
+  "kelime": "Nonsense",
+  "turkce_anlami": "Saçma"
+ },
+ {
+  "no": 672,
+  "kelime": "Notorious",
+  "turkce_anlami": "Kötü Ünlü, Adı Çıkmış"
+ },
+ {
+  "no": 673,
+  "kelime": "Novel",
+  "turkce_anlami": "1) Roman 2) Yeni, Alışılmamış, Özgün"
+ },
+ {
+  "no": 674,
+  "kelime": "Nude",
+  "turkce_anlami": "Çıplak"
+ },
+ {
+  "no": 675,
+  "kelime": "Nylon",
+  "turkce_anlami": "Naylon"
+ },
+ {
+  "no": 676,
+  "kelime": "Oar",
+  "turkce_anlami": "Kürek"
+ },
+ {
+  "no": 677,
+  "kelime": "Oasis",
+  "turkce_anlami": "Vaha"
+ },
+ {
+  "no": 678,
+  "kelime": "Oblige",
+  "turkce_anlami": "1) Zorunlu Kılmak 2) Minnettar Kılmak 3) İyilik Yapmak, Lütfetmek"
+ },
+ {
+  "no": 679,
+  "kelime": "Occur",
+  "turkce_anlami": "Meydana Gelmek, Olmak"
+ },
+ {
+  "no": 680,
+  "kelime": "Odd",
+  "turkce_anlami": "1) Tuhaf, Acayip 2) Tek (Sayı)"
+ },
+ {
+  "no": 681,
+  "kelime": "Okay (Ok)",
+  "turkce_anlami": "Peki, Tamam"
+ },
+ {
+  "no": 682,
+  "kelime": "Old-Fashioned",
+  "turkce_anlami": "Eski Moda"
+ },
+ {
+  "no": 683,
+  "kelime": "Omelette",
+  "turkce_anlami": "Omlet"
+ },
+ {
+  "no": 684,
+  "kelime": "Omit",
+  "turkce_anlami": "Atlamak, Hariç Bırakmak"
+ },
+ {
+  "no": 685,
+  "kelime": "Onion",
+  "turkce_anlami": "Soğan"
+ },
+ {
+  "no": 686,
+  "kelime": "Option",
+  "turkce_anlami": "Seçme, Seçenek, Opsiyon"
+ },
+ {
+  "no": 687,
+  "kelime": "Oral",
+  "turkce_anlami": "Sözlü"
+ },
+ {
+  "no": 688,
+  "kelime": "Orbit",
+  "turkce_anlami": "Yörünge"
+ },
+ {
+  "no": 689,
+  "kelime": "Orchard",
+  "turkce_anlami": "Meyve Bahçesi"
+ },
+ {
+  "no": 690,
+  "kelime": "Original",
+  "turkce_anlami": "Orijinal, İlk, Özgün"
+ },
+ {
+  "no": 691,
+  "kelime": "Oval",
+  "turkce_anlami": "Oval"
+ },
+ {
+  "no": 692,
+  "kelime": "Overdo",
+  "turkce_anlami": "Fazla Pişirmek, Fazla Yapmak"
+ },
+ {
+  "no": 693,
+  "kelime": "Overdue",
+  "turkce_anlami": "Vadesi Geçmiş"
+ },
+ {
+  "no": 694,
+  "kelime": "Overtake",
+  "turkce_anlami": "Geçmek, Sollamak"
+ },
+ {
+  "no": 695,
+  "kelime": "Overtime",
+  "turkce_anlami": "Fazla Mesai"
+ },
+ {
+  "no": 696,
+  "kelime": "Overwork",
+  "turkce_anlami": "Fazla Çalışmak, Aşırı Çalışmak"
+ },
+ {
+  "no": 697,
+  "kelime": "Owl",
+  "turkce_anlami": "Baykuş"
+ },
+ {
+  "no": 698,
+  "kelime": "Oxygen",
+  "turkce_anlami": "Oksijen"
+ },
+ {
+  "no": 699,
+  "kelime": "Oyster",
+  "turkce_anlami": "İstiridye"
+ },
+ {
+  "no": 700,
+  "kelime": "Packed",
+  "turkce_anlami": "Kalabalık, Tıka Basa Dolu; Paketlenmiş"
+ },
+ {
+  "no": 701,
+  "kelime": "Palm",
+  "turkce_anlami": "1) Avuç 2) Palmiye Ağacı"
+ },
+ {
+  "no": 702,
+  "kelime": "Panel",
+  "turkce_anlami": "Panel"
+ },
+ {
+  "no": 703,
+  "kelime": "Pants",
+  "turkce_anlami": "1) Don 2) Pantolon (AmE)"
+ },
+ {
+  "no": 704,
+  "kelime": "Parachute",
+  "turkce_anlami": "Paraşüt"
+ },
+ {
+  "no": 705,
+  "kelime": "Parade",
+  "turkce_anlami": "Resmi Geçit"
+ },
+ {
+  "no": 706,
+  "kelime": "Participate",
+  "turkce_anlami": "Katılmak, İştirak Etmek, Yer Almak"
+ },
+ {
+  "no": 707,
+  "kelime": "Passive",
+  "turkce_anlami": "Pasif, Eylemsiz"
+ },
+ {
+  "no": 708,
+  "kelime": "Pasta",
+  "turkce_anlami": "Makarna (Hamurdan Yapılan Şeyler)"
+ },
+ {
+  "no": 709,
+  "kelime": "Paste",
+  "turkce_anlami": "Beyaz Tutkal, Macun, Hamur"
+ },
+ {
+  "no": 710,
+  "kelime": "Pastime",
+  "turkce_anlami": "Eğlence, Hobi"
+ },
+ {
+  "no": 711,
+  "kelime": "Path",
+  "turkce_anlami": "Patika, Küçük Yol"
+ },
+ {
+  "no": 712,
+  "kelime": "Patrol",
+  "turkce_anlami": "Devriye"
+ },
+ {
+  "no": 713,
+  "kelime": "Patron",
+  "turkce_anlami": "1) Destekleyici Kişi 2) Devamlı Müşteri"
+ },
+ {
+  "no": 714,
+  "kelime": "Pause",
+  "turkce_anlami": "Mola, Ara"
+ },
+ {
+  "no": 715,
+  "kelime": "Paw",
+  "turkce_anlami": "Hayvan Pençesi"
+ },
+ {
+  "no": 716,
+  "kelime": "Pea",
+  "turkce_anlami": "Bezelye"
+ },
+ {
+  "no": 717,
+  "kelime": "Peach",
+  "turkce_anlami": "Şeftali"
+ },
+ {
+  "no": 718,
+  "kelime": "Peak",
+  "turkce_anlami": "Zirve, Tepe"
+ },
+ {
+  "no": 719,
+  "kelime": "Peanut",
+  "turkce_anlami": "Yer Fıstığı"
+ },
+ {
+  "no": 720,
+  "kelime": "Pearl",
+  "turkce_anlami": "İnci"
+ },
+ {
+  "no": 721,
+  "kelime": "Peasant",
+  "turkce_anlami": "Çiftçi, Köylü"
+ },
+ {
+  "no": 722,
+  "kelime": "Pedal",
+  "turkce_anlami": "Pedal"
+ },
+ {
+  "no": 723,
+  "kelime": "Pedestrian",
+  "turkce_anlami": "Yaya"
+ },
+ {
+  "no": 724,
+  "kelime": "Peel",
+  "turkce_anlami": "Kabuk Soymak (Meyve)"
+ },
+ {
+  "no": 725,
+  "kelime": "Penknife",
+  "turkce_anlami": "Çakı"
+ },
+ {
+  "no": 726,
+  "kelime": "Pension",
+  "turkce_anlami": "Emekli Maaşı"
+ },
+ {
+  "no": 727,
+  "kelime": "Perfume",
+  "turkce_anlami": "Parfüm"
+ },
+ {
+  "no": 728,
+  "kelime": "Peril",
+  "turkce_anlami": "Büyük Tehlike"
+ },
+ {
+  "no": 729,
+  "kelime": "Period",
+  "turkce_anlami": "1) Çağ, Devir, Dönem 2) Âdet (Hâli)"
+ },
+ {
+  "no": 730,
+  "kelime": "Permanent",
+  "turkce_anlami": "Devamlı, Sürekli"
+ },
+ {
+  "no": 731,
+  "kelime": "Persist",
+  "turkce_anlami": "Israr Etmek, Devam Etmek, Sürmek"
+ },
+ {
+  "no": 732,
+  "kelime": "Pessimist",
+  "turkce_anlami": "Kötümser"
+ },
+ {
+  "no": 733,
+  "kelime": "Petrol Station",
+  "turkce_anlami": "Benzinci"
+ },
+ {
+  "no": 734,
+  "kelime": "Philosophy",
+  "turkce_anlami": "Felsefe"
+ },
+ {
+  "no": 735,
+  "kelime": "Physical",
+  "turkce_anlami": "Fiziksel"
+ },
+ {
+  "no": 736,
+  "kelime": "Picket",
+  "turkce_anlami": "Grev Gözcüsü, Fabrika Önünde Bekleme"
+ },
+ {
+  "no": 737,
+  "kelime": "Pickle",
+  "turkce_anlami": "Turşu"
+ },
+ {
+  "no": 738,
+  "kelime": "Pillow",
+  "turkce_anlami": "Yastık"
+ },
+ {
+  "no": 739,
+  "kelime": "Pillowcase",
+  "turkce_anlami": "Yastık Kılıfı"
+ },
+ {
+  "no": 740,
+  "kelime": "Pinch",
+  "turkce_anlami": "Çimdiklemek, Sıkıştırmak (Kapıya Vb.)"
+ },
+ {
+  "no": 741,
+  "kelime": "Pincers",
+  "turkce_anlami": "1) Kerpeten 2) Kıskaç (Yengecin V.B.)"
+ },
+ {
+  "no": 742,
+  "kelime": "Pioneer",
+  "turkce_anlami": "Öncü"
+ },
+ {
+  "no": 743,
+  "kelime": "Pistol",
+  "turkce_anlami": "Tabanca"
+ },
+ {
+  "no": 744,
+  "kelime": "Pity",
+  "turkce_anlami": "Acımak (What A Pity: Ne Yazık)"
+ },
+ {
+  "no": 745,
+  "kelime": "Plastic",
+  "turkce_anlami": "Plastik"
+ },
+ {
+  "no": 746,
+  "kelime": "Platform",
+  "turkce_anlami": "1) Platform, Yüksekçe Yer, Kürsü 2) Peron"
+ },
+ {
+  "no": 747,
+  "kelime": "Playground",
+  "turkce_anlami": "Oyun Sahası"
+ },
+ {
+  "no": 748,
+  "kelime": "Plum",
+  "turkce_anlami": "1) Erik 2) Bonbon Şekeri"
+ },
+ {
+  "no": 749,
+  "kelime": "Plumber",
+  "turkce_anlami": "Tesisatçı"
+ },
+ {
+  "no": 750,
+  "kelime": "Pole",
+  "turkce_anlami": "1) Kutup 2) Direk, Kazık"
+ },
+ {
+  "no": 751,
+  "kelime": "Porcelain",
+  "turkce_anlami": "Porselen"
+ },
+ {
+  "no": 752,
+  "kelime": "Porter",
+  "turkce_anlami": "1) Hamal 2) Kapıcı"
+ },
+ {
+  "no": 753,
+  "kelime": "Postage",
+  "turkce_anlami": "Posta Ücreti"
+ },
+ {
+  "no": 754,
+  "kelime": "Poverty",
+  "turkce_anlami": "Fakirlik"
+ },
+ {
+  "no": 755,
+  "kelime": "Power Of Attorney",
+  "turkce_anlami": "Vekâletname"
+ },
+ {
+  "no": 756,
+  "kelime": "Power-House",
+  "turkce_anlami": "1) Elektrik Santrali 2) Olağanüstü Enerjiye Sahip Şey"
+ },
+ {
+  "no": 757,
+  "kelime": "Precious",
+  "turkce_anlami": "Kıymetli, Çok Sevilen"
+ },
+ {
+  "no": 758,
+  "kelime": "Precisely",
+  "turkce_anlami": "Kesinlikle, Tam Manasıyla"
+ },
+ {
+  "no": 759,
+  "kelime": "Prescription",
+  "turkce_anlami": "Reçete"
+ },
+ {
+  "no": 760,
+  "kelime": "Preserve",
+  "turkce_anlami": "Korumak, Konserve Yapmak"
+ },
+ {
+  "no": 761,
+  "kelime": "Primarily",
+  "turkce_anlami": "Başlıca, Esas Olarak"
+ },
+ {
+  "no": 762,
+  "kelime": "Primary",
+  "turkce_anlami": "1) Birincil, Öncelikli 2) Ana, Baş (Primary Cause = Ana Neden) 3) İlkokul"
+ },
+ {
+  "no": 763,
+  "kelime": "Primitive",
+  "turkce_anlami": "1) İlkel 2) Basit, Modası Geçmiş"
+ },
+ {
+  "no": 764,
+  "kelime": "Priority",
+  "turkce_anlami": "Öncelik"
+ },
+ {
+  "no": 765,
+  "kelime": "Privilege",
+  "turkce_anlami": "İmtiyaz"
+ },
+ {
+  "no": 766,
+  "kelime": "Process",
+  "turkce_anlami": "Süreç, İşlem"
+ },
+ {
+  "no": 767,
+  "kelime": "Prohibit",
+  "turkce_anlami": "Yasaklamak"
+ },
+ {
+  "no": 768,
+  "kelime": "Promote",
+  "turkce_anlami": "1) Terfi Ettirmek 2) Teşvik Etmek, Desteklemek 3) Tanıtımını Yapmak (Ürün Vb. Satış İçin)"
+ },
+ {
+  "no": 769,
+  "kelime": "Promotion",
+  "turkce_anlami": "Terfi"
+ },
+ {
+  "no": 770,
+  "kelime": "Propeller",
+  "turkce_anlami": "1) İleriye Yürüten Şey 2) Vapur Veya Uçak Pervanesi"
+ },
+ {
+  "no": 771,
+  "kelime": "Proportion",
+  "turkce_anlami": "Orantı"
+ },
+ {
+  "no": 772,
+  "kelime": "Prosecute",
+  "turkce_anlami": "Takip Etmek, Kovuşturmak, Dava Açmak, Suçlamak"
+ },
+ {
+  "no": 773,
+  "kelime": "Prostitution",
+  "turkce_anlami": "Fuhuş"
+ },
+ {
+  "no": 774,
+  "kelime": "Proverb",
+  "turkce_anlami": "Atasözü"
+ },
+ {
+  "no": 775,
+  "kelime": "Provocation",
+  "turkce_anlami": "Kışkırtma"
+ },
+ {
+  "no": 776,
+  "kelime": "Provoke",
+  "turkce_anlami": "Kışkırtmak, Kızdırmaya Neden Olmak"
+ },
+ {
+  "no": 777,
+  "kelime": "Publicity",
+  "turkce_anlami": "İlan, Reklam, Yayınlama"
+ },
+ {
+  "no": 778,
+  "kelime": "Pull Up",
+  "turkce_anlami": "Aracı Durdurmak"
+ },
+ {
+  "no": 779,
+  "kelime": "Pulse",
+  "turkce_anlami": "Nabız, Vuruş"
+ },
+ {
+  "no": 780,
+  "kelime": "Pumpkin",
+  "turkce_anlami": "Kabak"
+ },
+ {
+  "no": 781,
+  "kelime": "Punctual",
+  "turkce_anlami": "Tam Zamanında"
+ },
+ {
+  "no": 782,
+  "kelime": "Pure",
+  "turkce_anlami": "Saf, Temiz"
+ },
+ {
+  "no": 783,
+  "kelime": "Purse",
+  "turkce_anlami": "Küçük El Çantası"
+ },
+ {
+  "no": 784,
+  "kelime": "Pyramid",
+  "turkce_anlami": "Piramit"
+ },
+ {
+  "no": 785,
+  "kelime": "Qualified",
+  "turkce_anlami": "Ehliyetli, Kalifiye"
+ },
+ {
+  "no": 786,
+  "kelime": "Quota",
+  "turkce_anlami": "Kota, Kontenjan"
+ },
+ {
+  "no": 787,
+  "kelime": "Quote",
+  "turkce_anlami": "Alıntı Yapmak, Aktarmak"
+ },
+ {
+  "no": 788,
+  "kelime": "Racket",
+  "turkce_anlami": "Raket"
+ },
+ {
+  "no": 789,
+  "kelime": "Radar",
+  "turkce_anlami": "Radar"
+ },
+ {
+  "no": 790,
+  "kelime": "Railing",
+  "turkce_anlami": "Bahçe Parmaklıkları"
+ },
+ {
+  "no": 791,
+  "kelime": "Ram",
+  "turkce_anlami": "1) Koç 2) Vurmak, Toslamak"
+ },
+ {
+  "no": 792,
+  "kelime": "Rash",
+  "turkce_anlami": "1) Hızlı, Acele 2) Kızarıklık, İsilik"
+ },
+ {
+  "no": 793,
+  "kelime": "Rat",
+  "turkce_anlami": "Sıçan"
+ },
+ {
+  "no": 794,
+  "kelime": "Rear",
+  "turkce_anlami": "1) Yetiştirmek (İnsan, Kuş, Bitki) 2) Arka, Arka Taraf"
+ },
+ {
+  "no": 795,
+  "kelime": "Recession",
+  "turkce_anlami": "Duraklama, Gerileme, Ekonomide Durgunluk"
+ },
+ {
+  "no": 796,
+  "kelime": "Recipe",
+  "turkce_anlami": "Yemek Tarifi"
+ },
+ {
+  "no": 797,
+  "kelime": "Recollect",
+  "turkce_anlami": "Hatırlamak"
+ },
+ {
+  "no": 798,
+  "kelime": "Reconcile",
+  "turkce_anlami": "Uzlaştırmak, Barıştırmak"
+ },
+ {
+  "no": 799,
+  "kelime": "Reconciliation",
+  "turkce_anlami": "Uzlaşma"
+ },
+ {
+  "no": 800,
+  "kelime": "Referee",
+  "turkce_anlami": "Hakem"
+ },
+ {
+  "no": 801,
+  "kelime": "Referendum",
+  "turkce_anlami": "Referandum, Halk Oylaması"
+ },
+ {
+  "no": 802,
+  "kelime": "Refill",
+  "turkce_anlami": "Yeniden Doldurmak; Yedek (Kartuş, Dolum Vb.)"
+ },
+ {
+  "no": 803,
+  "kelime": "Refreshments",
+  "turkce_anlami": "İkram, Hafif Yiyecek Ve İçecekler"
+ },
+ {
+  "no": 804,
+  "kelime": "Refrigerator",
+  "turkce_anlami": "Buzdolabı"
+ },
+ {
+  "no": 805,
+  "kelime": "Region",
+  "turkce_anlami": "Bölge"
+ },
+ {
+  "no": 806,
+  "kelime": "Register",
+  "turkce_anlami": "1) Kütük, Sicil, Kayıt 2) Kaydolmak, Kaydetmek (Registered Post = Taahhütlü Mektup)"
+ },
+ {
+  "no": 807,
+  "kelime": "Regulation",
+  "turkce_anlami": "Yönetmelik, Yasa"
+ },
+ {
+  "no": 808,
+  "kelime": "Relate",
+  "turkce_anlami": "1) İlişkilendirmek, İlgili Olmak (Relate To) 2) Anlatmak, Nakletmek (Formal: Tell)"
+ },
+ {
+  "no": 809,
+  "kelime": "Relevant",
+  "turkce_anlami": "Bağıntılı, Konuyla İlişkili"
+ },
+ {
+  "no": 810,
+  "kelime": "Reliable",
+  "turkce_anlami": "Güvenilir"
+ },
+ {
+  "no": 811,
+  "kelime": "Reluctant",
+  "turkce_anlami": "İsteksiz, Gönülsüz"
+ },
+ {
+  "no": 812,
+  "kelime": "Remedy",
+  "turkce_anlami": "Çare"
+ },
+ {
+  "no": 813,
+  "kelime": "Remit",
+  "turkce_anlami": "1) Affetmek, Bağışlamak 2) Postayla Para Yollama- Havale"
+ },
+ {
+  "no": 814,
+  "kelime": "Remittance",
+  "turkce_anlami": "Havale (Para)"
+ },
+ {
+  "no": 815,
+  "kelime": "Reputation",
+  "turkce_anlami": "İtibar, Ün"
+ },
+ {
+  "no": 816,
+  "kelime": "Research",
+  "turkce_anlami": "Araştırma"
+ },
+ {
+  "no": 817,
+  "kelime": "Resent",
+  "turkce_anlami": "İçerlemek, Gücenmek, Kızmak"
+ },
+ {
+  "no": 818,
+  "kelime": "Reside",
+  "turkce_anlami": "Oturmak, İkamet Etmek"
+ },
+ {
+  "no": 819,
+  "kelime": "Resident",
+  "turkce_anlami": "Bölgede Yaşayan, Oturan"
+ },
+ {
+  "no": 820,
+  "kelime": "Respond",
+  "turkce_anlami": "Cevap Vermek"
+ },
+ {
+  "no": 821,
+  "kelime": "Restore",
+  "turkce_anlami": "1) Eski Haline Getirmek, Geri Vermek 2) Onarmak, Restore Etmek"
+ },
+ {
+  "no": 822,
+  "kelime": "Restrict",
+  "turkce_anlami": "Sınırlamak"
+ },
+ {
+  "no": 823,
+  "kelime": "Resume",
+  "turkce_anlami": "Yeniden Başlamak"
+ },
+ {
+  "no": 824,
+  "kelime": "Retail",
+  "turkce_anlami": "Perakende, Perakende Satış"
+ },
+ {
+  "no": 825,
+  "kelime": "Retaliation",
+  "turkce_anlami": "İntikam, Tepki, Misilleme"
+ },
+ {
+  "no": 826,
+  "kelime": "Revenue",
+  "turkce_anlami": "Gelir"
+ },
+ {
+  "no": 827,
+  "kelime": "Reverse",
+  "turkce_anlami": "Ters, Arka (Reverse Gear = Geri Vites)"
+ },
+ {
+  "no": 828,
+  "kelime": "Revise",
+  "turkce_anlami": "Tekrar Gözden Geçirip Düzeltmek"
+ },
+ {
+  "no": 829,
+  "kelime": "Revolution",
+  "turkce_anlami": "Devrim"
+ },
+ {
+  "no": 830,
+  "kelime": "Rid",
+  "turkce_anlami": "Kurtarmak, Temizlemek (To Get Rid Of:Başından Atmak)"
+ },
+ {
+  "no": 831,
+  "kelime": "Rifle",
+  "turkce_anlami": "Tüfek"
+ },
+ {
+  "no": 832,
+  "kelime": "Rocket",
+  "turkce_anlami": "Roket"
+ },
+ {
+  "no": 833,
+  "kelime": "Roundabout",
+  "turkce_anlami": "1) Dolambaçlı, Dolaylı 2) Ada-Trafikte 3) Yaklaşık Olarak"
+ },
+ {
+  "no": 834,
+  "kelime": "Route",
+  "turkce_anlami": "Rota"
+ },
+ {
+  "no": 835,
+  "kelime": "Rubber",
+  "turkce_anlami": "1) Lastik, Kauçuk 2) Silgi"
+ },
+ {
+  "no": 836,
+  "kelime": "Rug",
+  "turkce_anlami": "Küçük Halı, Kilim"
+ },
+ {
+  "no": 837,
+  "kelime": "Ruin",
+  "turkce_anlami": "Harabe, Yıkım, Mahvetme"
+ },
+ {
+  "no": 838,
+  "kelime": "Rust",
+  "turkce_anlami": "Pas"
+ },
+ {
+  "no": 839,
+  "kelime": "Sacrifice",
+  "turkce_anlami": "Kurban, Fedakârlık"
+ },
+ {
+  "no": 840,
+  "kelime": "Safari",
+  "turkce_anlami": "Safari, Hayvan Avlama Yolculuğu"
+ },
+ {
+  "no": 841,
+  "kelime": "Safety-Belt",
+  "turkce_anlami": "Emniyet Kemeri"
+ },
+ {
+  "no": 842,
+  "kelime": "Safety-Pin",
+  "turkce_anlami": "Çengelli İğne"
+ },
+ {
+  "no": 843,
+  "kelime": "Salmon",
+  "turkce_anlami": "1) Som Balığı 2) Sarımsı Pembe Renk (Somon Rengi)"
+ },
+ {
+  "no": 844,
+  "kelime": "Saloon",
+  "turkce_anlami": "1) Saloon Car = Normal Araba 2) Salon 3) Gemi Salonu"
+ },
+ {
+  "no": 845,
+  "kelime": "Salute",
+  "turkce_anlami": "Selam Vermek (Asker)"
+ },
+ {
+  "no": 846,
+  "kelime": "Sample",
+  "turkce_anlami": "Örnek, Numune"
+ },
+ {
+  "no": 847,
+  "kelime": "Sandpaper",
+  "turkce_anlami": "1) Zımpara Kâğıdı 2) Zımparalamak"
+ },
+ {
+  "no": 848,
+  "kelime": "Sardine",
+  "turkce_anlami": "Sardalya"
+ },
+ {
+  "no": 849,
+  "kelime": "Satellite",
+  "turkce_anlami": "Uydu"
+ },
+ {
+  "no": 850,
+  "kelime": "Satin",
+  "turkce_anlami": "Saten, Atlas"
+ },
+ {
+  "no": 851,
+  "kelime": "Sauce",
+  "turkce_anlami": "Salça, Sos"
+ },
+ {
+  "no": 852,
+  "kelime": "Saucepan",
+  "turkce_anlami": "Saplı Tencere"
+ },
+ {
+  "no": 853,
+  "kelime": "Saucer",
+  "turkce_anlami": "Fincan Tabağı"
+ },
+ {
+  "no": 854,
+  "kelime": "Sausage",
+  "turkce_anlami": "Sosis"
+ },
+ {
+  "no": 855,
+  "kelime": "Savage",
+  "turkce_anlami": "Vahşi, Yabani, Yırtıcı"
+ },
+ {
+  "no": 856,
+  "kelime": "Savour",
+  "turkce_anlami": "Tat, Lezzet, Çeşni; Tadını Çıkarmak"
+ },
+ {
+  "no": 857,
+  "kelime": "Saw",
+  "turkce_anlami": "1) Testere 2) Görmek (See’nin Past Tense’i)"
+ },
+ {
+  "no": 858,
+  "kelime": "Saxophone",
+  "turkce_anlami": "Saksofon"
+ },
+ {
+  "no": 859,
+  "kelime": "Scandal",
+  "turkce_anlami": "Skandal"
+ },
+ {
+  "no": 860,
+  "kelime": "Scare",
+  "turkce_anlami": "Korkutmak"
+ },
+ {
+  "no": 861,
+  "kelime": "Scarf",
+  "turkce_anlami": "Atkı"
+ },
+ {
+  "no": 862,
+  "kelime": "Scene",
+  "turkce_anlami": "Olayın Geçtiği Yer, Manzara, Tiyatronun Bir Sahnesi"
+ },
+ {
+  "no": 863,
+  "kelime": "Scheme",
+  "turkce_anlami": "Plan, Proje"
+ },
+ {
+  "no": 864,
+  "kelime": "Scholarship",
+  "turkce_anlami": "Burs"
+ },
+ {
+  "no": 865,
+  "kelime": "Scone",
+  "turkce_anlami": "Bir Çeşit Küçük Çörek"
+ },
+ {
+  "no": 866,
+  "kelime": "Scorpion",
+  "turkce_anlami": "Akrep"
+ },
+ {
+  "no": 867,
+  "kelime": "Scramble",
+  "turkce_anlami": "1) Çırpmak 2) Hızlı Hareket Veya Tırmanış"
+ },
+ {
+  "no": 868,
+  "kelime": "Scruff",
+  "turkce_anlami": "1) Ense 2) Kirli, Pasaklı İnsan"
+ },
+ {
+  "no": 869,
+  "kelime": "Seal",
+  "turkce_anlami": "1) Mühürlemek, Kapatmak (Kutu, Mektup, Kapı Vb.) 2) Fok Balığı"
+ },
+ {
+  "no": 870,
+  "kelime": "Seaside",
+  "turkce_anlami": "Deniz Kenarı"
+ },
+ {
+  "no": 871,
+  "kelime": "Seat-Belt",
+  "turkce_anlami": "Emniyet Kemeri"
+ },
+ {
+  "no": 872,
+  "kelime": "Second-Rate",
+  "turkce_anlami": "İkinci Sınıf, Kalitesiz"
+ },
+ {
+  "no": 873,
+  "kelime": "Secure",
+  "turkce_anlami": "Emniyetli, Sağlam"
+ },
+ {
+  "no": 874,
+  "kelime": "See Over",
+  "turkce_anlami": "İncelemek, Kontrol Etmek"
+ },
+ {
+  "no": 875,
+  "kelime": "Segment",
+  "turkce_anlami": "Dilim (Pasta, Portakal), Dilimlemek, Bölmek"
+ },
+ {
+  "no": 876,
+  "kelime": "Senate",
+  "turkce_anlami": "Senato"
+ },
+ {
+  "no": 877,
+  "kelime": "Senior",
+  "turkce_anlami": "Yaşça Veya Kıdemce Büyük"
+ },
+ {
+  "no": 878,
+  "kelime": "Sergeant",
+  "turkce_anlami": "Çavuş"
+ },
+ {
+  "no": 879,
+  "kelime": "Serviette",
+  "turkce_anlami": "Peçete"
+ },
+ {
+  "no": 880,
+  "kelime": "Set Off, Out",
+  "turkce_anlami": "Seyahate Başlamak, Yola Çıkmak"
+ },
+ {
+  "no": 881,
+  "kelime": "Set On",
+  "turkce_anlami": "Saldırmak, Üzerine Saldırtmak"
+ },
+ {
+  "no": 882,
+  "kelime": "Sex",
+  "turkce_anlami": "Cinsiyet, Cins"
+ },
+ {
+  "no": 883,
+  "kelime": "Shallow",
+  "turkce_anlami": "Sığ"
+ },
+ {
+  "no": 884,
+  "kelime": "Shampoo",
+  "turkce_anlami": "Şampuan, Baş Yıkamak"
+ },
+ {
+  "no": 885,
+  "kelime": "Shark",
+  "turkce_anlami": "Köpek Balığı"
+ },
+ {
+  "no": 886,
+  "kelime": "Sharpshooter",
+  "turkce_anlami": "Keskin Nişancı"
+ },
+ {
+  "no": 887,
+  "kelime": "Shave",
+  "turkce_anlami": "Tıraş Olmak, Tıraş Etmek"
+ },
+ {
+  "no": 888,
+  "kelime": "Shelf",
+  "turkce_anlami": "Raf"
+ },
+ {
+  "no": 889,
+  "kelime": "Shield",
+  "turkce_anlami": "Kalkan, Kılıf"
+ },
+ {
+  "no": 890,
+  "kelime": "Shift",
+  "turkce_anlami": "1) Değiştirme 2) Vardiya"
+ },
+ {
+  "no": 891,
+  "kelime": "Shoelace",
+  "turkce_anlami": "Ayakkabı Bağı"
+ },
+ {
+  "no": 892,
+  "kelime": "Shoot Down",
+  "turkce_anlami": "Düşürmek (Uçak); Reddetmek"
+ },
+ {
+  "no": 893,
+  "kelime": "Shortcut",
+  "turkce_anlami": "Kestirme"
+ },
+ {
+  "no": 894,
+  "kelime": "Shortage",
+  "turkce_anlami": "Yokluk, Kıtlık"
+ },
+ {
+  "no": 895,
+  "kelime": "Shrink",
+  "turkce_anlami": "Çekmek, Küçülmek"
+ },
+ {
+  "no": 896,
+  "kelime": "Significant",
+  "turkce_anlami": "Manalı, Önemli"
+ },
+ {
+  "no": 897,
+  "kelime": "Signpost",
+  "turkce_anlami": "İşaret Direği"
+ },
+ {
+  "no": 898,
+  "kelime": "Silly",
+  "turkce_anlami": "Budala, Aptal"
+ },
+ {
+  "no": 899,
+  "kelime": "Silo",
+  "turkce_anlami": "Silo, Depo"
+ },
+ {
+  "no": 900,
+  "kelime": "Sincere",
+  "turkce_anlami": "İçten, Samimi, Sahte Olmayan"
+ },
+ {
+  "no": 901,
+  "kelime": "Singular",
+  "turkce_anlami": "Acayip, Tek, Eşsiz; Tekil (Dil Bilgisi)"
+ },
+ {
+  "no": 902,
+  "kelime": "Siren",
+  "turkce_anlami": "Siren"
+ },
+ {
+  "no": 903,
+  "kelime": "Skim",
+  "turkce_anlami": "Köpüğünü, Yağını Almak (Süt, Yoğurt), Ana Fikri Almak"
+ },
+ {
+  "no": 904,
+  "kelime": "Skull",
+  "turkce_anlami": "Kafatası"
+ },
+ {
+  "no": 905,
+  "kelime": "Slice",
+  "turkce_anlami": "Dilim, Dilimlemek"
+ },
+ {
+  "no": 906,
+  "kelime": "Slipper",
+  "turkce_anlami": "Terlik"
+ },
+ {
+  "no": 907,
+  "kelime": "Slot",
+  "turkce_anlami": "Uzun, Düz Delik, Boşluk, Jeton Koyma Yeri Vb."
+ },
+ {
+  "no": 908,
+  "kelime": "Smart",
+  "turkce_anlami": "1) Akıllı 2) Açıkgöz 3) Şık"
+ },
+ {
+  "no": 909,
+  "kelime": "Smuggle",
+  "turkce_anlami": "Kaçakçılık Yapmak, Kaçırmak (Gümrük, İçki, Esrar Vb.)"
+ },
+ {
+  "no": 910,
+  "kelime": "Snack",
+  "turkce_anlami": "Atıştırmalık, Hafif Yemek"
+ },
+ {
+  "no": 911,
+  "kelime": "Snag",
+  "turkce_anlami": "Pürüz"
+ },
+ {
+  "no": 912,
+  "kelime": "Snub",
+  "turkce_anlami": "Küçümsemek, Hakir Görmek"
+ },
+ {
+  "no": 913,
+  "kelime": "So Far",
+  "turkce_anlami": "Şimdiye Kadar (=Up To Now)"
+ },
+ {
+  "no": 914,
+  "kelime": "Soak",
+  "turkce_anlami": "Islatmak"
+ },
+ {
+  "no": 915,
+  "kelime": "Soccer",
+  "turkce_anlami": "Futbol"
+ },
+ {
+  "no": 916,
+  "kelime": "Social",
+  "turkce_anlami": "Sosyal"
+ },
+ {
+  "no": 917,
+  "kelime": "Sock",
+  "turkce_anlami": "1) Çorap 2) Vurmak, Kırmak 3) Put A Sock In It = Susmak"
+ },
+ {
+  "no": 918,
+  "kelime": "Solidarity",
+  "turkce_anlami": "Dayanışma"
+ },
+ {
+  "no": 919,
+  "kelime": "Sophisticated",
+  "turkce_anlami": "Kültürlü, Görmüş Geçirmiş; Gelişmiş, Karmaşık"
+ },
+ {
+  "no": 920,
+  "kelime": "Souvenir",
+  "turkce_anlami": "Hatıra"
+ },
+ {
+  "no": 921,
+  "kelime": "Span",
+  "turkce_anlami": "1) Süre, Aralık (İki Sınır Arasındaki Zaman, Mesafe Vb.) 2) Karış"
+ },
+ {
+  "no": 922,
+  "kelime": "Spanner",
+  "turkce_anlami": "Somun Sıkma Aleti (Adjustable Spanner = İngiliz Anahtarı)"
+ },
+ {
+  "no": 923,
+  "kelime": "Spectacular",
+  "turkce_anlami": "Görülmeye Değer"
+ },
+ {
+  "no": 924,
+  "kelime": "Spectator",
+  "turkce_anlami": "İzleyici (Maç Vb.)"
+ },
+ {
+  "no": 925,
+  "kelime": "Speedometer",
+  "turkce_anlami": "Hızölçer"
+ },
+ {
+  "no": 926,
+  "kelime": "Spice",
+  "turkce_anlami": "Baharat"
+ },
+ {
+  "no": 927,
+  "kelime": "Spider",
+  "turkce_anlami": "Örümcek"
+ },
+ {
+  "no": 928,
+  "kelime": "Spill",
+  "turkce_anlami": "Dökmek, Saçmak (Sıvı)"
+ },
+ {
+  "no": 929,
+  "kelime": "Spiral",
+  "turkce_anlami": "Spiral"
+ },
+ {
+  "no": 930,
+  "kelime": "Spit",
+  "turkce_anlami": "Tükürmek"
+ },
+ {
+  "no": 931,
+  "kelime": "Splash",
+  "turkce_anlami": "Sıçratma"
+ },
+ {
+  "no": 932,
+  "kelime": "Squash",
+  "turkce_anlami": "1) Bir Çeşit Oyun 2) Ezmek"
+ },
+ {
+  "no": 933,
+  "kelime": "Squeeze",
+  "turkce_anlami": "Sıkışmak, Sıkıştırmak, Sıkmak"
+ },
+ {
+  "no": 934,
+  "kelime": "Stabilize",
+  "turkce_anlami": "Dengelemek, İstikrara Kavuşturmak"
+ },
+ {
+  "no": 935,
+  "kelime": "Stable",
+  "turkce_anlami": "1) Ahır 2) İstikrarlı (Stable Government)"
+ },
+ {
+  "no": 936,
+  "kelime": "Stadium",
+  "turkce_anlami": "Stadyum"
+ },
+ {
+  "no": 937,
+  "kelime": "Stall",
+  "turkce_anlami": "1) Küçük Dükkân, Tezgâh 2) Vakit Kazanma"
+ },
+ {
+  "no": 938,
+  "kelime": "Stapler",
+  "turkce_anlami": "Zımba (Tel)"
+ },
+ {
+  "no": 939,
+  "kelime": "Stationery",
+  "turkce_anlami": "Kırtasiye"
+ },
+ {
+  "no": 940,
+  "kelime": "Statue",
+  "turkce_anlami": "Heykel"
+ },
+ {
+  "no": 941,
+  "kelime": "Steak",
+  "turkce_anlami": "Biftek"
+ },
+ {
+  "no": 942,
+  "kelime": "Steel",
+  "turkce_anlami": "1) Çelik 2) Büyük Güç"
+ },
+ {
+  "no": 943,
+  "kelime": "Steep",
+  "turkce_anlami": "1) Dik, Sarp 2) Hızlı Yükselme Veya Düşme 3) Fahiş, Çok Fazla (Fiyat)"
+ },
+ {
+  "no": 944,
+  "kelime": "Stepchild",
+  "turkce_anlami": "Üvey Çocuk"
+ },
+ {
+  "no": 945,
+  "kelime": "Sterile",
+  "turkce_anlami": "1) Kısır 2) Steril, Mikropsuz"
+ },
+ {
+  "no": 946,
+  "kelime": "Sterilize",
+  "turkce_anlami": "Kısırlaştırmak, Sterilize Etmek, Mikroplardan Arındırmak"
+ },
+ {
+  "no": 947,
+  "kelime": "Stethoscope",
+  "turkce_anlami": "Göğüs Dinleme Cihazı, Stetoskop"
+ },
+ {
+  "no": 948,
+  "kelime": "Steward",
+  "turkce_anlami": "1) Erkek Hostes 2) Kâhya (Çiftlik Vb.)"
+ },
+ {
+  "no": 949,
+  "kelime": "Stock Certificate",
+  "turkce_anlami": "Hisse Senedi"
+ },
+ {
+  "no": 950,
+  "kelime": "Stool",
+  "turkce_anlami": "Tabure"
+ },
+ {
+  "no": 951,
+  "kelime": "Storm",
+  "turkce_anlami": "Fırtına"
+ },
+ {
+  "no": 952,
+  "kelime": "Strain",
+  "turkce_anlami": "Germek, Süzmek, İncitmek, Çok Güç, Zor"
+ },
+ {
+  "no": 953,
+  "kelime": "Strainer",
+  "turkce_anlami": "Süzgeç"
+ },
+ {
+  "no": 954,
+  "kelime": "Strap",
+  "turkce_anlami": "Tutacak, Askı (Elbise, Ayakkabı)"
+ },
+ {
+  "no": 955,
+  "kelime": "Stretcher",
+  "turkce_anlami": "Sedye"
+ },
+ {
+  "no": 956,
+  "kelime": "Structure",
+  "turkce_anlami": "Yapı"
+ },
+ {
+  "no": 957,
+  "kelime": "Studio",
+  "turkce_anlami": "Stüdyo"
+ },
+ {
+  "no": 958,
+  "kelime": "Stutter",
+  "turkce_anlami": "Kekelemek, Kekeme"
+ },
+ {
+  "no": 959,
+  "kelime": "Style",
+  "turkce_anlami": "Stil, Üslup"
+ },
+ {
+  "no": 960,
+  "kelime": "Submit",
+  "turkce_anlami": "1) Sunmak, Onaya Sunmak 2) Teslim Olma, Boyun Eğme"
+ },
+ {
+  "no": 961,
+  "kelime": "Subscribe",
+  "turkce_anlami": "1) Abone Olmak 2) Düzenli Bağış Yapmak 3) Katılmak, Benimsemek (Subscribe To A View)"
+ },
+ {
+  "no": 962,
+  "kelime": "Subsidize",
+  "turkce_anlami": "Sübvanse Etmek (At School You Can Buy Subsidized Meals)"
+ },
+ {
+  "no": 963,
+  "kelime": "Subsidy",
+  "turkce_anlami": "Yardım, Sübvansiyon (Devletten)"
+ },
+ {
+  "no": 964,
+  "kelime": "Substance",
+  "turkce_anlami": "Madde, Cevher"
+ },
+ {
+  "no": 965,
+  "kelime": "Substitute",
+  "turkce_anlami": "Yerine Koymak, Yerine Geçmek; Yedek, İkame"
+ },
+ {
+  "no": 966,
+  "kelime": "Subtract",
+  "turkce_anlami": "Çıkarmak (6-3=3)"
+ },
+ {
+  "no": 967,
+  "kelime": "Sufficient",
+  "turkce_anlami": "Yeterli"
+ },
+ {
+  "no": 968,
+  "kelime": "Suicide",
+  "turkce_anlami": "İntihar (Commit Suicide: İntihar Etmek)"
+ },
+ {
+  "no": 969,
+  "kelime": "Suitcase",
+  "turkce_anlami": "Bavul (Elbise İçin)"
+ },
+ {
+  "no": 970,
+  "kelime": "Summary",
+  "turkce_anlami": "Özet"
+ },
+ {
+  "no": 971,
+  "kelime": "Summit",
+  "turkce_anlami": "Zirve"
+ },
+ {
+  "no": 972,
+  "kelime": "Sunset",
+  "turkce_anlami": "Güneşin Batışı"
+ },
+ {
+  "no": 973,
+  "kelime": "Superior",
+  "turkce_anlami": "Daha İyi, Üstün; Amir"
+ },
+ {
+  "no": 974,
+  "kelime": "Supervise",
+  "turkce_anlami": "Denetlemek, Gözetmek"
+ },
+ {
+  "no": 975,
+  "kelime": "Supplies",
+  "turkce_anlami": "Erzak, Malzemeler"
+ },
+ {
+  "no": 976,
+  "kelime": "Suppress",
+  "turkce_anlami": "1) Baskı Altına Alma, Sindirme 2) Yayınlanmasını Önleme"
+ },
+ {
+  "no": 977,
+  "kelime": "Supreme",
+  "turkce_anlami": "Yüce, Üstün"
+ },
+ {
+  "no": 978,
+  "kelime": "Surgeon",
+  "turkce_anlami": "Cerrah"
+ },
+ {
+  "no": 979,
+  "kelime": "Surgery",
+  "turkce_anlami": "Ameliyat"
+ },
+ {
+  "no": 980,
+  "kelime": "Surrender",
+  "turkce_anlami": "Teslim Olmak (To Yield)"
+ },
+ {
+  "no": 981,
+  "kelime": "Suspend",
+  "turkce_anlami": "Askıya Almak, Durdurmak"
+ },
+ {
+  "no": 982,
+  "kelime": "Suspension",
+  "turkce_anlami": "1) Asma, Asılma (Suspension Bridge: Asma Köprü) 2) Askıya Alma, Uzaklaştırma"
+ },
+ {
+  "no": 983,
+  "kelime": "Suspicion",
+  "turkce_anlami": "Şüphe"
+ },
+ {
+  "no": 984,
+  "kelime": "Swan",
+  "turkce_anlami": "Kuğu"
+ },
+ {
+  "no": 985,
+  "kelime": "Sweat",
+  "turkce_anlami": "Ter, Terlemek"
+ },
+ {
+  "no": 986,
+  "kelime": "Sweater",
+  "turkce_anlami": "Süveter"
+ },
+ {
+  "no": 987,
+  "kelime": "Swollen",
+  "turkce_anlami": "Şişmiş"
+ },
+ {
+  "no": 988,
+  "kelime": "Syrup",
+  "turkce_anlami": "Şurup"
+ },
+ {
+  "no": 989,
+  "kelime": "Tablet",
+  "turkce_anlami": "Tablet"
+ },
+ {
+  "no": 990,
+  "kelime": "Taboo",
+  "turkce_anlami": "Ayıp, Yasak, Tabu"
+ },
+ {
+  "no": 991,
+  "kelime": "Talent",
+  "turkce_anlami": "Yetenek, Kabiliyet (Üstün)"
+ },
+ {
+  "no": 992,
+  "kelime": "Tan",
+  "turkce_anlami": "Bronz Ten, Bronzlaşmak"
+ },
+ {
+  "no": 993,
+  "kelime": "Tangerine",
+  "turkce_anlami": "Mandalina"
+ },
+ {
+  "no": 994,
+  "kelime": "Tape-Measure",
+  "turkce_anlami": "Mezura"
+ },
+ {
+  "no": 995,
+  "kelime": "Target",
+  "turkce_anlami": "Hedef"
+ },
+ {
+  "no": 996,
+  "kelime": "Tariff",
+  "turkce_anlami": "Gümrük Vergisi, Tarife, Fiyat Listesi"
+ },
+ {
+  "no": 997,
+  "kelime": "Tart",
+  "turkce_anlami": "1) Turta, Tart, Pasta 2) Ekşi"
+ },
+ {
+  "no": 998,
+  "kelime": "Tease",
+  "turkce_anlami": "1) Takılmak, Kızdırmak, Alay Etmek 2) Kabartmak (Saç)"
+ },
+ {
+  "no": 999,
+  "kelime": "Technique",
+  "turkce_anlami": "Teknik"
+ },
+ {
+  "no": 1000,
+  "kelime": "Teenager",
+  "turkce_anlami": "Ergen, Genç (13-19 Yaş Arası)"
+ },
+ {
+  "no": 1001,
+  "kelime": "Temple",
+  "turkce_anlami": "Tapınak"
+ },
+ {
+  "no": 1002,
+  "kelime": "Temporary",
+  "turkce_anlami": "Geçici"
+ },
+ {
+  "no": 1003,
+  "kelime": "Tempt",
+  "turkce_anlami": "Cezbetmek, Şeytana Uydurmak"
+ },
+ {
+  "no": 1004,
+  "kelime": "Tenant",
+  "turkce_anlami": "Kiracı"
+ },
+ {
+  "no": 1005,
+  "kelime": "Tend",
+  "turkce_anlami": "Eğiliminde Olmak, Meyilli Olmak; Bakmak, İlgilenmek"
+ },
+ {
+  "no": 1006,
+  "kelime": "Tent",
+  "turkce_anlami": "Çadır"
+ },
+ {
+  "no": 1007,
+  "kelime": "Terminal",
+  "turkce_anlami": "Terminal"
+ },
+ {
+  "no": 1008,
+  "kelime": "Terrace",
+  "turkce_anlami": "Teras, Sıra Evler"
+ },
+ {
+  "no": 1009,
+  "kelime": "Terrify",
+  "turkce_anlami": "Korkutmak"
+ },
+ {
+  "no": 1010,
+  "kelime": "Territory",
+  "turkce_anlami": "Bölge, Toprak"
+ },
+ {
+  "no": 1011,
+  "kelime": "Theme",
+  "turkce_anlami": "Tema, Konu"
+ },
+ {
+  "no": 1012,
+  "kelime": "Theory",
+  "turkce_anlami": "Teori"
+ },
+ {
+  "no": 1013,
+  "kelime": "Thermometer",
+  "turkce_anlami": "Termometre"
+ },
+ {
+  "no": 1014,
+  "kelime": "Third",
+  "turkce_anlami": "Üçüncü"
+ },
+ {
+  "no": 1015,
+  "kelime": "Thirteenth",
+  "turkce_anlami": "On Üçüncü"
+ },
+ {
+  "no": 1016,
+  "kelime": "Thirtieth",
+  "turkce_anlami": "Otuzuncu"
+ },
+ {
+  "no": 1017,
+  "kelime": "Thoroughly",
+  "turkce_anlami": "Tamamıyla, Bütün İnce Detaylarıyla"
+ },
+ {
+  "no": 1018,
+  "kelime": "Thoughtful",
+  "turkce_anlami": "Düşünceli, Başkalarını Düşünen"
+ },
+ {
+  "no": 1019,
+  "kelime": "Thoughtless",
+  "turkce_anlami": "Düşüncesiz"
+ },
+ {
+  "no": 1020,
+  "kelime": "Thumb",
+  "turkce_anlami": "Başparmak"
+ },
+ {
+  "no": 1021,
+  "kelime": "Tick",
+  "turkce_anlami": "Saat Sesi, Onay İşareti"
+ },
+ {
+  "no": 1022,
+  "kelime": "Tide",
+  "turkce_anlami": "Gel-Git Olayı"
+ },
+ {
+  "no": 1023,
+  "kelime": "Tiger",
+  "turkce_anlami": "Kaplan"
+ },
+ {
+  "no": 1024,
+  "kelime": "Tiny",
+  "turkce_anlami": "Çok Küçük"
+ },
+ {
+  "no": 1025,
+  "kelime": "Toilet",
+  "turkce_anlami": "Tuvalet"
+ },
+ {
+  "no": 1026,
+  "kelime": "Token",
+  "turkce_anlami": "1) İşaret 2) Jeton"
+ },
+ {
+  "no": 1027,
+  "kelime": "Tomato",
+  "turkce_anlami": "Domates"
+ },
+ {
+  "no": 1028,
+  "kelime": "Ton",
+  "turkce_anlami": "Ton (1000 Kg.)"
+ },
+ {
+  "no": 1029,
+  "kelime": "Tone",
+  "turkce_anlami": "Ton (Ses, Işık Vs.)"
+ },
+ {
+  "no": 1030,
+  "kelime": "Tool",
+  "turkce_anlami": "Alet (Çekiç, Balta Vb.)"
+ },
+ {
+  "no": 1031,
+  "kelime": "Toothpick",
+  "turkce_anlami": "Kürdan"
+ },
+ {
+  "no": 1032,
+  "kelime": "Torch",
+  "turkce_anlami": "1) Meşale 2) El Feneri"
+ },
+ {
+  "no": 1033,
+  "kelime": "Torpedo",
+  "turkce_anlami": "Torpil"
+ },
+ {
+  "no": 1034,
+  "kelime": "Tortoise",
+  "turkce_anlami": "Kaplumbağa"
+ },
+ {
+  "no": 1035,
+  "kelime": "Torture",
+  "turkce_anlami": "İşkence, İşkence Etmek"
+ },
+ {
+  "no": 1036,
+  "kelime": "Tough",
+  "turkce_anlami": "Zor, Güç, Sert"
+ },
+ {
+  "no": 1037,
+  "kelime": "Tournament",
+  "turkce_anlami": "Turnuva"
+ },
+ {
+  "no": 1038,
+  "kelime": "Tradition",
+  "turkce_anlami": "Gelenek"
+ },
+ {
+  "no": 1039,
+  "kelime": "Tragedy",
+  "turkce_anlami": "Trajedi"
+ },
+ {
+  "no": 1040,
+  "kelime": "Transform",
+  "turkce_anlami": "Dönüştürmek, Bir Şeyin Şeklini Değiştirmek"
+ },
+ {
+  "no": 1041,
+  "kelime": "Transparent",
+  "turkce_anlami": "Saydam"
+ },
+ {
+  "no": 1042,
+  "kelime": "Trap",
+  "turkce_anlami": "Tuzak, Kapan, Yakalamak"
+ },
+ {
+  "no": 1043,
+  "kelime": "Tremendous",
+  "turkce_anlami": "Çok Büyük, Harika"
+ },
+ {
+  "no": 1044,
+  "kelime": "Trigger",
+  "turkce_anlami": "1) Tetik (Who Pulled The Trigger?) 2) Tetiklemek, Yol Açmak"
+ },
+ {
+  "no": 1045,
+  "kelime": "Tripod",
+  "turkce_anlami": "Üç Ayaklı Sehpa, Fotoğraf Sehpası"
+ },
+ {
+  "no": 1046,
+  "kelime": "Troop",
+  "turkce_anlami": "İnsan Veya Hayvan Grubu, Sürü"
+ },
+ {
+  "no": 1047,
+  "kelime": "Troops",
+  "turkce_anlami": "Askerler"
+ },
+ {
+  "no": 1048,
+  "kelime": "Truck",
+  "turkce_anlami": "Kamyon"
+ },
+ {
+  "no": 1049,
+  "kelime": "Tuition",
+  "turkce_anlami": "Öğretim, Özel Ders; Okul Ücreti"
+ },
+ {
+  "no": 1050,
+  "kelime": "Tulip",
+  "turkce_anlami": "Lale, Lale Fidanı"
+ },
+ {
+  "no": 1051,
+  "kelime": "Tummy",
+  "turkce_anlami": "Karın, Mide"
+ },
+ {
+  "no": 1052,
+  "kelime": "Turban",
+  "turkce_anlami": "Sarık"
+ },
+ {
+  "no": 1053,
+  "kelime": "Turnkey",
+  "turkce_anlami": "Anahtar Teslim (Proje Vb.)"
+ },
+ {
+  "no": 1054,
+  "kelime": "Turnover",
+  "turkce_anlami": "Ciro (Satış)"
+ },
+ {
+  "no": 1055,
+  "kelime": "Typist",
+  "turkce_anlami": "Daktiloda Yazı Yazan Kimse"
+ },
+ {
+  "no": 1056,
+  "kelime": "Tyre",
+  "turkce_anlami": "Lastik"
+ },
+ {
+  "no": 1057,
+  "kelime": "Ufo",
+  "turkce_anlami": "Unidentified Flying Object: Tanımlanmamış Uçan Cisim"
+ },
+ {
+  "no": 1058,
+  "kelime": "Undergo",
+  "turkce_anlami": "Geçirmek (Ameliyat, Değişim Vb.), Maruz Kalmak, Katlanmak"
+ },
+ {
+  "no": 1059,
+  "kelime": "Underline",
+  "turkce_anlami": "Yazının, Kelimenin Altını Çizmek"
+ },
+ {
+  "no": 1060,
+  "kelime": "Unfair",
+  "turkce_anlami": "Adil Olmayan"
+ },
+ {
+  "no": 1061,
+  "kelime": "Unit",
+  "turkce_anlami": "Birim, Ünite, Bölüm (Units: Birler Basamağı)"
+ },
+ {
+  "no": 1062,
+  "kelime": "Up To You",
+  "turkce_anlami": "Sana Kalmış, Nasıl İstersen (It’s Up To You)"
+ },
+ {
+  "no": 1063,
+  "kelime": "Upon",
+  "turkce_anlami": "Üstünde"
+ },
+ {
+  "no": 1064,
+  "kelime": "Upside-Down",
+  "turkce_anlami": "Tepe Taklak, Baş Aşağı, Ters"
+ },
+ {
+  "no": 1065,
+  "kelime": "Urban",
+  "turkce_anlami": "Şehirsel, Kente Ait (Urban Life: Şehirsel Yaşam)"
+ },
+ {
+  "no": 1066,
+  "kelime": "V.I.P.",
+  "turkce_anlami": "(Very Important Person), Çok Önemli Kişi"
+ },
+ {
+  "no": 1067,
+  "kelime": "Vacation",
+  "turkce_anlami": "Tatil"
+ },
+ {
+  "no": 1068,
+  "kelime": "Vacuum cleaner",
+  "turkce_anlami": "Elektrik Süpürgesi"
+ },
+ {
+  "no": 1069,
+  "kelime": "Van",
+  "turkce_anlami": "Kamyonet, Minibüs"
+ },
+ {
+  "no": 1070,
+  "kelime": "Vanilla",
+  "turkce_anlami": "Vanilya"
+ },
+ {
+  "no": 1071,
+  "kelime": "Vaporize",
+  "turkce_anlami": "Buharlaşmak"
+ },
+ {
+  "no": 1072,
+  "kelime": "Vase",
+  "turkce_anlami": "Vazo"
+ },
+ {
+  "no": 1073,
+  "kelime": "Veil",
+  "turkce_anlami": "Peçe, Duvak, Örtü"
+ },
+ {
+  "no": 1074,
+  "kelime": "Vein",
+  "turkce_anlami": "Damar"
+ },
+ {
+  "no": 1075,
+  "kelime": "Velvet",
+  "turkce_anlami": "Kadife"
+ },
+ {
+  "no": 1076,
+  "kelime": "Venture",
+  "turkce_anlami": "Girişim, Riskli Teşebbüs (Genelde İş Hayatında)"
+ },
+ {
+  "no": 1077,
+  "kelime": "Verb",
+  "turkce_anlami": "Fiil"
+ },
+ {
+  "no": 1078,
+  "kelime": "Verdict",
+  "turkce_anlami": "Hüküm"
+ },
+ {
+  "no": 1079,
+  "kelime": "Vertical",
+  "turkce_anlami": "Dikey"
+ },
+ {
+  "no": 1080,
+  "kelime": "Vest",
+  "turkce_anlami": "1) Atlet, Fanila (BrE) 2) Yelek (AmE)"
+ },
+ {
+  "no": 1081,
+  "kelime": "Vet",
+  "turkce_anlami": "Veteriner"
+ },
+ {
+  "no": 1082,
+  "kelime": "Via",
+  "turkce_anlami": "Yoluyla, Üzerinden, Aracılığıyla (We Go From London To Van Via Paris.)"
+ },
+ {
+  "no": 1083,
+  "kelime": "Viable",
+  "turkce_anlami": "Uygulanabilir (But In Practice It Wouldn’t Be Viable)"
+ },
+ {
+  "no": 1084,
+  "kelime": "Vice",
+  "turkce_anlami": "1) Yardımcı, Liderin Yardımcısı 2) Mengene 3) Kötü Alışkanlık, Ahlaki Kusur"
+ },
+ {
+  "no": 1085,
+  "kelime": "Vicious Circle",
+  "turkce_anlami": "Kısır Döngü"
+ },
+ {
+  "no": 1086,
+  "kelime": "Victimize",
+  "turkce_anlami": "Mağdur Etmek, Haksızlığa Uğratmak (Grubun Suçunu Bir Kişiye Yüklemek)"
+ },
+ {
+  "no": 1087,
+  "kelime": "Vinegar",
+  "turkce_anlami": "Sirke"
+ },
+ {
+  "no": 1088,
+  "kelime": "Violin",
+  "turkce_anlami": "Keman"
+ },
+ {
+  "no": 1089,
+  "kelime": "Vital",
+  "turkce_anlami": "Çok Önemli, Hayati"
+ },
+ {
+  "no": 1090,
+  "kelime": "Volcano",
+  "turkce_anlami": "Volkan, Yanardağ"
+ },
+ {
+  "no": 1091,
+  "kelime": "Volleyball",
+  "turkce_anlami": "Voleybol"
+ },
+ {
+  "no": 1092,
+  "kelime": "Voluntary",
+  "turkce_anlami": "Gönüllü"
+ },
+ {
+  "no": 1093,
+  "kelime": "Vomit",
+  "turkce_anlami": "Kusmak"
+ },
+ {
+  "no": 1094,
+  "kelime": "Vowel",
+  "turkce_anlami": "Sesli Harf (A, E, İ)"
+ },
+ {
+  "no": 1095,
+  "kelime": "Vulnerable",
+  "turkce_anlami": "Savunmasız, Korunmasız, Zayıf"
+ },
+ {
+  "no": 1096,
+  "kelime": "Vulture",
+  "turkce_anlami": "1) Akbaba 2) Haris Kimse"
+ },
+ {
+  "no": 1097,
+  "kelime": "Wager",
+  "turkce_anlami": "İddiaya Girmek"
+ },
+ {
+  "no": 1098,
+  "kelime": "Wagon",
+  "turkce_anlami": "Yük Vagonu, At Arabası"
+ },
+ {
+  "no": 1099,
+  "kelime": "Waist",
+  "turkce_anlami": "Bel"
+ },
+ {
+  "no": 1100,
+  "kelime": "Waistcoat",
+  "turkce_anlami": "Yelek"
+ },
+ {
+  "no": 1101,
+  "kelime": "Wallet",
+  "turkce_anlami": "Cüzdan"
+ },
+ {
+  "no": 1102,
+  "kelime": "Walnut",
+  "turkce_anlami": "Ceviz"
+ },
+ {
+  "no": 1103,
+  "kelime": "Warder",
+  "turkce_anlami": "1) Bekçi, Muhafız 2) Gardiyan"
+ },
+ {
+  "no": 1104,
+  "kelime": "Wardrobe",
+  "turkce_anlami": "Gardırop, Büyük Dolap"
+ },
+ {
+  "no": 1105,
+  "kelime": "Ware",
+  "turkce_anlami": "Eşya (Kitchen Ware Vb.)"
+ },
+ {
+  "no": 1106,
+  "kelime": "Warehouse",
+  "turkce_anlami": "Depo"
+ },
+ {
+  "no": 1107,
+  "kelime": "Warrant",
+  "turkce_anlami": "Yetki Belgesi, Müzekkere; Garanti"
+ },
+ {
+  "no": 1108,
+  "kelime": "Wasp",
+  "turkce_anlami": "Eşek Arısı"
+ },
+ {
+  "no": 1109,
+  "kelime": "Waterproof",
+  "turkce_anlami": "Su Geçirmeyen"
+ },
+ {
+  "no": 1110,
+  "kelime": "Water-Colours",
+  "turkce_anlami": "Sulu Boya"
+ },
+ {
+  "no": 1111,
+  "kelime": "Whale",
+  "turkce_anlami": "Balina"
+ },
+ {
+  "no": 1112,
+  "kelime": "What If",
+  "turkce_anlami": "Ya ... Olursa?, Ne Olurdu?"
+ },
+ {
+  "no": 1113,
+  "kelime": "What’s Its (His/Her)",
+  "turkce_anlami": "Bilmem Kim (Birisinin Adını Unutma)"
+ },
+ {
+  "no": 1114,
+  "kelime": "What’s More",
+  "turkce_anlami": "Bunun Yanı Sıra, Üstelik"
+ },
+ {
+  "no": 1115,
+  "kelime": "Wheel",
+  "turkce_anlami": "Tekerlek, Çark, Tekerlekli Bir Şeyi Elle İtmek"
+ },
+ {
+  "no": 1116,
+  "kelime": "Whim",
+  "turkce_anlami": "Kapris"
+ },
+ {
+  "no": 1117,
+  "kelime": "Whisper",
+  "turkce_anlami": "Fısıldamak, Fısıldaşmak"
+ },
+ {
+  "no": 1118,
+  "kelime": "Windscreen",
+  "turkce_anlami": "Araba Ön Camı"
+ },
+ {
+  "no": 1119,
+  "kelime": "Windpipe",
+  "turkce_anlami": "Nefes Borusu"
+ },
+ {
+  "no": 1120,
+  "kelime": "Wing",
+  "turkce_anlami": "Kanat (Kuş, Uçak) (Left Wing: Sol Kesimi Destekleyenler)"
+ },
+ {
+  "no": 1121,
+  "kelime": "Wisdom",
+  "turkce_anlami": "Bilgelik, Akıl"
+ },
+ {
+  "no": 1122,
+  "kelime": "Worship",
+  "turkce_anlami": "1) Tapmak, Tapınmak, İbadet 2) Hayranlık, Saygı"
+ },
+ {
+  "no": 1123,
+  "kelime": "Wrist",
+  "turkce_anlami": "Bilek"
+ },
+ {
+  "no": 1124,
+  "kelime": "Zoom",
+  "turkce_anlami": "Yaklaştırmak"
+ }
+]
